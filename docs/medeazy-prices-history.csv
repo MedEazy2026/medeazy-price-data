@@ -1797,3 +1797,11 @@ detected_at_utc,date_uk,event,treatment,product,dose,pharmacy,gphc_number,old_pr
 2026-11-18T22:03:46Z,2026-11-18,price_change,Wegovy injection,Wegovy injection,7.2mg,Lotus Weight Loss,9011284,151.00,146.00,-5.00,-3.3,LWSAVE
 2026-11-18T22:03:46Z,2026-11-18,price_change,Foundayo,Foundayo,2.5mg,Lotus Weight Loss,9011284,114.00,64.00,-50.00,-43.9,LWSAVE
 2026-11-18T22:03:46Z,2026-11-18,price_change,Foundayo,Foundayo,5.5mg,Lotus Weight Loss,9011284,114.00,64.00,-50.00,-43.9,LWSAVE
+2026-11-30T01:59:02Z,2026-11-30,price_change,Mounjaro,Mounjaro,2.5mg,Asda,1116105,148.97,135.47,-13.50,-9.1,
+2026-11-30T01:59:02Z,2026-11-30,price_change,Mounjaro,Mounjaro,10mg,Pharmacy Advance,9012423,259.99,244.99,-15.00,-5.8,
+2026-11-30T01:59:02Z,2026-11-30,price_change,Mounjaro,Mounjaro,12.5mg,Pharmacy Advance,9012423,274.99,264.99,-10.00,-3.6,
+2026-11-30T01:59:02Z,2026-11-30,price_change,Mounjaro,Mounjaro,15mg,Pharmacy Advance,9012423,299.99,284.99,-15.00,-5.0,
+2026-11-30T01:59:02Z,2026-11-30,price_change,Mounjaro,Mounjaro,2.5mg,Pharmacy Advance,9012423,149.99,144.99,-5.00,-3.3,
+2026-11-30T01:59:02Z,2026-11-30,price_change,Mounjaro,Mounjaro,5mg,Pharmacy Advance,9012423,169.99,164.99,-5.00,-2.9,
+2026-11-30T01:59:02Z,2026-11-30,price_change,Mounjaro,Mounjaro,7.5mg,Pharmacy Advance,9012423,239.99,220.99,-19.00,-7.9,
+2026-11-30T01:59:02Z,2026-11-30,price_change,Mounjaro,Mounjaro,12.5mg,The Independent Pharmacy,9012559,304.99,309.99,5.00,1.6,
