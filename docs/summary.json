@@ -4,7 +4,7 @@
   "last_checked_date": "2026-12-01",
   "tracking_since": "2026-10-04",
   "pharmacies_tracked": 77,
-  "listings": 1492,
+  "listings": 1493,
   "price_changes_recorded": 322,
   "biggest_gap": {
     "treatment": "Wegovy injection",
@@ -28,7 +28,7 @@
       "treatment": "Foundayo",
       "product": "Foundayo",
       "dose": "0.8mg",
-      "pharmacies": 48,
+      "pharmacies": 49,
       "lowest": 59.99,
       "median": 99.0,
       "highest": 138.99,

@@ -2729,6 +2729,19 @@
   "product": "Foundayo",
   "treatment": "Foundayo"
  },
+ "foundayo|Rees Pharmacy|0_8mg": {
+  "active_ingredient": "orforglipron",
+  "discount_code": "SAVE25",
+  "discount_detail": "25% off for New and Returning customers",
+  "dose": "0.8mg",
+  "form": "daily tablet",
+  "gphc_number": "1089262",
+  "pharmacy": "Rees Pharmacy",
+  "pharmacy_website": "reespharmacy.co.uk",
+  "price_gbp": 81.75,
+  "product": "Foundayo",
+  "treatment": "Foundayo"
+ },
  "foundayo|Rees Pharmacy|14_5mg": {
   "active_ingredient": "orforglipron",
   "discount_code": "SAVE25",
