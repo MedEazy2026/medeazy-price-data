@@ -1805,3 +1805,35 @@ detected_at_utc,date_uk,event,treatment,product,dose,pharmacy,gphc_number,old_pr
 2026-11-30T01:59:02Z,2026-11-30,price_change,Mounjaro,Mounjaro,5mg,Pharmacy Advance,9012423,169.99,164.99,-5.00,-2.9,
 2026-11-30T01:59:02Z,2026-11-30,price_change,Mounjaro,Mounjaro,7.5mg,Pharmacy Advance,9012423,239.99,220.99,-19.00,-7.9,
 2026-11-30T01:59:02Z,2026-11-30,price_change,Mounjaro,Mounjaro,12.5mg,The Independent Pharmacy,9012559,304.99,309.99,5.00,1.6,
+2026-12-01T02:28:32Z,2026-12-01,listed,Foundayo,Foundayo,14.5mg,Rees Pharmacy,1089262,,126.75,,,SAVE25
+2026-12-01T02:28:32Z,2026-12-01,listed,Foundayo,Foundayo,17.2mg,Rees Pharmacy,1089262,,134.25,,,SAVE25
+2026-12-01T02:28:32Z,2026-12-01,listed,Foundayo,Foundayo,2.5mg,Rees Pharmacy,1089262,,81.75,,,SAVE25
+2026-12-01T02:28:32Z,2026-12-01,listed,Foundayo,Foundayo,5.5mg,Rees Pharmacy,1089262,,86.25,,,SAVE25
+2026-12-01T02:28:32Z,2026-12-01,listed,Foundayo,Foundayo,9mg,Rees Pharmacy,1089262,,104.25,,,SAVE25
+2026-12-01T02:28:32Z,2026-12-01,removed,Mounjaro,Mounjaro,10mg,Curate,9012920,195.00,,,,
+2026-12-01T02:28:32Z,2026-12-01,removed,Mounjaro,Mounjaro,12.5mg,Curate,9012920,205.00,,,,
+2026-12-01T02:28:32Z,2026-12-01,removed,Mounjaro,Mounjaro,15mg,Curate,9012920,225.00,,,,
+2026-12-01T02:28:32Z,2026-12-01,removed,Mounjaro,Mounjaro,2.5mg,Curate,9012920,95.00,,,,
+2026-12-01T02:28:32Z,2026-12-01,removed,Mounjaro,Mounjaro,5mg,Curate,9012920,125.00,,,,
+2026-12-01T02:28:32Z,2026-12-01,removed,Mounjaro,Mounjaro,7.5mg,Curate,9012920,165.00,,,,
+2026-12-01T02:28:32Z,2026-12-01,listed,Mounjaro,Mounjaro,10mg,Rees Pharmacy,1089262,,202.49,,,SAVE25
+2026-12-01T02:28:32Z,2026-12-01,listed,Mounjaro,Mounjaro,12.5mg,Rees Pharmacy,1089262,,209.99,,,SAVE25
+2026-12-01T02:28:32Z,2026-12-01,listed,Mounjaro,Mounjaro,15mg,Rees Pharmacy,1089262,,224.99,,,SAVE25
+2026-12-01T02:28:32Z,2026-12-01,listed,Mounjaro,Mounjaro,2.5mg,Rees Pharmacy,1089262,,112.49,,,SAVE25
+2026-12-01T02:28:32Z,2026-12-01,listed,Mounjaro,Mounjaro,5mg,Rees Pharmacy,1089262,,138.74,,,SAVE25
+2026-12-01T02:28:32Z,2026-12-01,listed,Mounjaro,Mounjaro,7.5mg,Rees Pharmacy,1089262,,179.99,,,SAVE25
+2026-12-01T02:28:32Z,2026-12-01,listed,Wegovy pill,Wegovy pill,1.5mg,Rees Pharmacy,1089262,,74.25,,,SAVE25
+2026-12-01T02:28:32Z,2026-12-01,listed,Wegovy pill,Wegovy pill,25mg,Rees Pharmacy,1089262,,149.25,,,SAVE25
+2026-12-01T02:28:32Z,2026-12-01,listed,Wegovy pill,Wegovy pill,4mg,Rees Pharmacy,1089262,,81.75,,,SAVE25
+2026-12-01T02:28:32Z,2026-12-01,listed,Wegovy pill,Wegovy pill,9mg,Rees Pharmacy,1089262,,104.25,,,SAVE25
+2026-12-01T02:28:32Z,2026-12-01,removed,Wegovy injection,Wegovy injection,0.25mg,Curate,9012920,125.00,,,,
+2026-12-01T02:28:32Z,2026-12-01,removed,Wegovy injection,Wegovy injection,0.5mg,Curate,9012920,125.00,,,,
+2026-12-01T02:28:32Z,2026-12-01,removed,Wegovy injection,Wegovy injection,1.7mg,Curate,9012920,175.00,,,,
+2026-12-01T02:28:32Z,2026-12-01,removed,Wegovy injection,Wegovy injection,1mg,Curate,9012920,125.00,,,,
+2026-12-01T02:28:32Z,2026-12-01,removed,Wegovy injection,Wegovy injection,2.4mg,Curate,9012920,225.00,,,,
+2026-12-01T02:28:32Z,2026-12-01,removed,Wegovy injection,Wegovy injection,7.2mg,Curate,9012920,265.00,,,,
+2026-12-01T02:28:32Z,2026-12-01,listed,Wegovy injection,Wegovy injection,0.25mg,Rees Pharmacy,1089262,,97.49,,,SAVE25
+2026-12-01T02:28:32Z,2026-12-01,listed,Wegovy injection,Wegovy injection,0.5mg,Rees Pharmacy,1089262,,97.49,,,SAVE25
+2026-12-01T02:28:32Z,2026-12-01,listed,Wegovy injection,Wegovy injection,1.7mg,Rees Pharmacy,1089262,,131.24,,,SAVE25
+2026-12-01T02:28:32Z,2026-12-01,listed,Wegovy injection,Wegovy injection,1mg,Rees Pharmacy,1089262,,97.49,,,SAVE25
+2026-12-01T02:28:32Z,2026-12-01,listed,Wegovy injection,Wegovy injection,2.4mg,Rees Pharmacy,1089262,,172.49,,,SAVE25
