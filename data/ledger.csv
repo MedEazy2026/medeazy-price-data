@@ -1838,3 +1838,60 @@ detected_at_utc,date_uk,event,treatment,product,dose,pharmacy,gphc_number,old_pr
 2026-12-01T02:28:32Z,2026-12-01,listed,Wegovy injection,Wegovy injection,1mg,Rees Pharmacy,1089262,,97.49,,,SAVE25
 2026-12-01T02:28:32Z,2026-12-01,listed,Wegovy injection,Wegovy injection,2.4mg,Rees Pharmacy,1089262,,172.49,,,SAVE25
 2026-12-01T21:25:36Z,2026-12-01,listed,Foundayo,Foundayo,0.8mg,Rees Pharmacy,1089262,,81.75,,,SAVE25
+2026-12-02T17:32:36Z,2026-12-02,price_change,Foundayo,Foundayo,0.8mg,Happy Pharmacy,9012585,104.99,94.49,-10.50,-10.0,
+2026-12-02T17:32:36Z,2026-12-02,price_change,Foundayo,Foundayo,14.5mg,Happy Pharmacy,9012585,184.99,166.49,-18.50,-10.0,
+2026-12-02T17:32:36Z,2026-12-02,price_change,Foundayo,Foundayo,17.2mg,Happy Pharmacy,9012585,194.99,175.49,-19.50,-10.0,
+2026-12-02T17:32:36Z,2026-12-02,price_change,Foundayo,Foundayo,2.5mg,Happy Pharmacy,9012585,114.99,103.49,-11.50,-10.0,
+2026-12-02T17:32:36Z,2026-12-02,price_change,Foundayo,Foundayo,5.5mg,Happy Pharmacy,9012585,134.99,121.49,-13.50,-10.0,
+2026-12-02T17:32:36Z,2026-12-02,price_change,Foundayo,Foundayo,9mg,Happy Pharmacy,9012585,159.99,143.99,-16.00,-10.0,
+2026-12-02T17:32:36Z,2026-12-02,price_change,Foundayo,Foundayo,0.8mg,New Health,9011199,65.00,74.00,9.00,13.8,
+2026-12-02T17:32:36Z,2026-12-02,price_change,Foundayo,Foundayo,14.5mg,New Health,9011199,112.00,120.00,8.00,7.1,
+2026-12-02T17:32:36Z,2026-12-02,price_change,Foundayo,Foundayo,17.2mg,New Health,9011199,112.00,120.00,8.00,7.1,
+2026-12-02T17:32:36Z,2026-12-02,price_change,Foundayo,Foundayo,2.5mg,New Health,9011199,65.00,74.00,9.00,13.8,
+2026-12-02T17:32:36Z,2026-12-02,price_change,Foundayo,Foundayo,5.5mg,New Health,9011199,65.00,74.00,9.00,13.8,
+2026-12-02T17:32:36Z,2026-12-02,price_change,Foundayo,Foundayo,9mg,New Health,9011199,84.00,92.00,8.00,9.5,
+2026-12-02T17:32:36Z,2026-12-02,listed,Foundayo,Foundayo,0.8mg,Pharmacy + Me,9013270,,96.99,,,ME5OFF
+2026-12-02T17:32:36Z,2026-12-02,listed,Foundayo,Foundayo,14.5mg,Pharmacy + Me,9013270,,183.99,,,ME5OFF
+2026-12-02T17:32:36Z,2026-12-02,listed,Foundayo,Foundayo,17.2mg,Pharmacy + Me,9013270,,205.99,,,ME5OFF
+2026-12-02T17:32:36Z,2026-12-02,listed,Foundayo,Foundayo,2.5mg,Pharmacy + Me,9013270,,117.99,,,ME5OFF
+2026-12-02T17:32:36Z,2026-12-02,listed,Foundayo,Foundayo,5.5mg,Pharmacy + Me,9013270,,139.99,,,ME5OFF
+2026-12-02T17:32:36Z,2026-12-02,listed,Foundayo,Foundayo,9mg,Pharmacy + Me,9013270,,161.99,,,ME5OFF
+2026-12-02T17:32:36Z,2026-12-02,price_change,Mounjaro,Mounjaro,10mg,Happy Pharmacy,9012585,269.99,242.99,-27.00,-10.0,
+2026-12-02T17:32:36Z,2026-12-02,price_change,Mounjaro,Mounjaro,12.5mg,Happy Pharmacy,9012585,289.99,260.99,-29.00,-10.0,
+2026-12-02T17:32:36Z,2026-12-02,price_change,Mounjaro,Mounjaro,15mg,Happy Pharmacy,9012585,319.99,287.99,-32.00,-10.0,
+2026-12-02T17:32:36Z,2026-12-02,price_change,Mounjaro,Mounjaro,2.5mg,Happy Pharmacy,9012585,149.99,134.99,-15.00,-10.0,
+2026-12-02T17:32:36Z,2026-12-02,price_change,Mounjaro,Mounjaro,5mg,Happy Pharmacy,9012585,189.99,170.99,-19.00,-10.0,
+2026-12-02T17:32:36Z,2026-12-02,price_change,Mounjaro,Mounjaro,7.5mg,Happy Pharmacy,9012585,249.99,224.99,-25.00,-10.0,
+2026-12-02T17:32:36Z,2026-12-02,price_change,Mounjaro,Mounjaro,10mg,New Health,9011199,189.00,202.00,13.00,6.9,MedEazy9
+2026-12-02T17:32:36Z,2026-12-02,price_change,Mounjaro,Mounjaro,12.5mg,New Health,9011199,203.00,219.00,16.00,7.9,MedEazy9
+2026-12-02T17:32:36Z,2026-12-02,price_change,Mounjaro,Mounjaro,15mg,New Health,9011199,220.00,239.00,19.00,8.6,MedEazy9
+2026-12-02T17:32:36Z,2026-12-02,price_change,Mounjaro,Mounjaro,2.5mg,New Health,9011199,90.00,111.00,21.00,23.3,MedEazy9
+2026-12-02T17:32:36Z,2026-12-02,price_change,Mounjaro,Mounjaro,5mg,New Health,9011199,121.00,126.00,5.00,4.1,MedEazy9
+2026-12-02T17:32:36Z,2026-12-02,price_change,Mounjaro,Mounjaro,7.5mg,New Health,9011199,169.00,178.00,9.00,5.3,MedEazy9
+2026-12-02T17:32:36Z,2026-12-02,listed,Mounjaro,Mounjaro,10mg,Pharmacy + Me,9013270,,220.99,,,ME5OFF
+2026-12-02T17:32:36Z,2026-12-02,listed,Mounjaro,Mounjaro,12.5mg,Pharmacy + Me,9013270,,240.99,,,ME5OFF
+2026-12-02T17:32:36Z,2026-12-02,listed,Mounjaro,Mounjaro,15mg,Pharmacy + Me,9013270,,259.99,,,ME5OFF
+2026-12-02T17:32:36Z,2026-12-02,listed,Mounjaro,Mounjaro,2.5mg,Pharmacy + Me,9013270,,124.99,,,ME5OFF
+2026-12-02T17:32:36Z,2026-12-02,listed,Mounjaro,Mounjaro,5mg,Pharmacy + Me,9013270,,142.99,,,ME5OFF
+2026-12-02T17:32:36Z,2026-12-02,listed,Mounjaro,Mounjaro,7.5mg,Pharmacy + Me,9013270,,194.99,,,ME5OFF
+2026-12-02T17:32:36Z,2026-12-02,price_change,Wegovy pill,Wegovy pill,1.5mg,Happy Pharmacy,9012585,109.99,98.99,-11.00,-10.0,
+2026-12-02T17:32:36Z,2026-12-02,price_change,Wegovy pill,Wegovy pill,25mg,Happy Pharmacy,9012585,194.99,175.49,-19.50,-10.0,
+2026-12-02T17:32:36Z,2026-12-02,price_change,Wegovy pill,Wegovy pill,4mg,Happy Pharmacy,9012585,119.99,107.99,-12.00,-10.0,
+2026-12-02T17:32:36Z,2026-12-02,price_change,Wegovy pill,Wegovy pill,9mg,Happy Pharmacy,9012585,139.99,125.99,-14.00,-10.0,
+2026-12-02T17:32:36Z,2026-12-02,price_change,Wegovy pill,Wegovy pill,25mg,New Health,9011199,139.00,136.00,-3.00,-2.2,MedEazy9
+2026-12-02T17:32:36Z,2026-12-02,listed,Wegovy pill,Wegovy pill,1.5mg,Pharmacy + Me,9013270,,106.99,,,ME5OFF
+2026-12-02T17:32:36Z,2026-12-02,listed,Wegovy pill,Wegovy pill,25mg,Pharmacy + Me,9013270,,169.99,,,ME5OFF
+2026-12-02T17:32:36Z,2026-12-02,listed,Wegovy pill,Wegovy pill,4mg,Pharmacy + Me,9013270,,108.99,,,ME5OFF
+2026-12-02T17:32:36Z,2026-12-02,listed,Wegovy pill,Wegovy pill,9mg,Pharmacy + Me,9013270,,124.99,,,ME5OFF
+2026-12-02T17:32:36Z,2026-12-02,price_change,Wegovy injection,Wegovy injection,0.25mg,Happy Pharmacy,9012585,99.99,89.99,-10.00,-10.0,
+2026-12-02T17:32:36Z,2026-12-02,price_change,Wegovy injection,Wegovy injection,0.5mg,Happy Pharmacy,9012585,109.99,98.99,-11.00,-10.0,
+2026-12-02T17:32:36Z,2026-12-02,price_change,Wegovy injection,Wegovy injection,1.7mg,Happy Pharmacy,9012585,164.99,148.49,-16.50,-10.0,
+2026-12-02T17:32:36Z,2026-12-02,price_change,Wegovy injection,Wegovy injection,1mg,Happy Pharmacy,9012585,124.99,112.49,-12.50,-10.0,
+2026-12-02T17:32:36Z,2026-12-02,price_change,Wegovy injection,Wegovy injection,2.4mg,Happy Pharmacy,9012585,209.99,188.99,-21.00,-10.0,
+2026-12-02T17:32:36Z,2026-12-02,price_change,Wegovy injection,Wegovy injection,2.4mg,New Health,9011199,102.00,101.00,-1.00,-1.0,MedEazy9
+2026-12-02T17:32:36Z,2026-12-02,listed,Wegovy injection,Wegovy injection,0.25mg,Pharmacy + Me,9013270,,75.99,,,ME5OFF
+2026-12-02T17:32:36Z,2026-12-02,listed,Wegovy injection,Wegovy injection,0.5mg,Pharmacy + Me,9013270,,75.99,,,ME5OFF
+2026-12-02T17:32:36Z,2026-12-02,listed,Wegovy injection,Wegovy injection,1.7mg,Pharmacy + Me,9013270,,131.99,,,ME5OFF
+2026-12-02T17:32:36Z,2026-12-02,listed,Wegovy injection,Wegovy injection,1mg,Pharmacy + Me,9013270,,75.99,,,ME5OFF
+2026-12-02T17:32:36Z,2026-12-02,listed,Wegovy injection,Wegovy injection,2.4mg,Pharmacy + Me,9013270,,187.99,,,ME5OFF
+2026-12-02T17:32:36Z,2026-12-02,listed,Wegovy injection,Wegovy injection,7.2mg,Pharmacy + Me,9013270,,189.99,,,ME5OFF

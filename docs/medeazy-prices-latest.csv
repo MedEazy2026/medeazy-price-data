@@ -1,9 +1,9 @@
 treatment,active_ingredient,form,product,dose,pharmacy,gphc_number,pharmacy_website,price_gbp,price_since,discount_code,discount_detail
 Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Medexpress,9012633,medexpress.co.uk,59.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Lotus Weight Loss,9011284,lotusweightloss.co.uk,64.00,2026-11-18,LWSAVE,£50 off all doses for new customers
-Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,New Health,9011199,new.co.uk,65.00,2026-11-13,,
 Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Assured Pharmacy,1121967,assuredpharmacy.co.uk,69.95,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Medicine Market place,1116946,medicinemarketplace.com,73.00,2026-10-12,,
+Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,New Health,9011199,new.co.uk,74.00,2026-12-02,,
 Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Morrisons Clinic,9011171,clinic.morrisons.com,79.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Phlo Clinic,9011171,phloclinic.co.uk,79.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Rees Pharmacy,1089262,reespharmacy.co.uk,81.75,2026-12-01,SAVE25,25% off for New and Returning customers
@@ -16,10 +16,12 @@ Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Cured Pharmacy,9012511,curedph
 Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Farmeci,9011790,farmeci.com,90.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Pharmacy Planet,9012778,pharmacyplanet.com,90.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Pills2U,9012634,pills2u.co.uk,92.99,2026-10-12,,
+Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Happy Pharmacy,9012585,happypharmacy.co.uk,94.49,2026-12-02,,
 Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Cuva Health,9012581,cuvahealth.co.uk,94.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Medino,9011921,medino.com,94.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Live Well Weight Loss,9012516,livewellweightloss.co.uk,95.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Peak Pharmacy,9012214,peakpharmacy.co.uk,95.00,2026-10-12,,
+Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Pharmacy + Me,9013270,pharmacyme.co.uk,96.99,2026-12-02,ME5OFF,£5 off for new customers only
 Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Boots Online Doctor,1030075,onlinedoctor.boots.com,99.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Click 2 Pharmacy,1033781,click2pharmacy.co.uk,99.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Cloud Pharmacy,9012073,cloudpharmacy.co.uk,99.00,2026-10-12,,
@@ -31,7 +33,6 @@ Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Pharmacy2U,9010146,pharmacy2u.
 Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Pharmulous,9012252,pharmulous.co.uk,99.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Zava,9012701,zavamed.com,99.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,The Care Pharmacy,9010308,thecarepharmacy.com,104.00,2026-10-12,,
-Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Happy Pharmacy,9012585,happypharmacy.co.uk,104.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Yourpharmacy,9012029,yourpharmacy.uk,105.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Pillsorted,9011258,pillsorted.com,107.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Chemist4U,9011784,chemist-4-u.com,109.00,2026-10-12,,
@@ -49,7 +50,7 @@ Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Trim,9012710,gettrim.co.uk,125
 Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Chequp,9012707,chequp.com,129.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,0.8mg,Pharmacy Online,9011378,pharmacyonline.co.uk,138.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,2.5mg,Lotus Weight Loss,9011284,lotusweightloss.co.uk,64.00,2026-11-18,LWSAVE,£50 off all doses for new customers
-Foundayo,orforglipron,daily tablet,Foundayo,2.5mg,New Health,9011199,new.co.uk,65.00,2026-11-13,,
+Foundayo,orforglipron,daily tablet,Foundayo,2.5mg,New Health,9011199,new.co.uk,74.00,2026-12-02,,
 Foundayo,orforglipron,daily tablet,Foundayo,2.5mg,Medicine Market place,1116946,medicinemarketplace.com,77.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,2.5mg,Rees Pharmacy,1089262,reespharmacy.co.uk,81.75,2026-12-01,SAVE25,25% off for New and Returning customers
 Foundayo,orforglipron,daily tablet,Foundayo,2.5mg,Curely,9012401,curely.co.uk,84.99,2026-10-12,,
@@ -58,6 +59,7 @@ Foundayo,orforglipron,daily tablet,Foundayo,2.5mg,Pills2U,9012634,pills2u.co.uk,
 Foundayo,orforglipron,daily tablet,Foundayo,2.5mg,Oxford Online Pharmacy,9012205,oxfordonlinepharmacy.co.uk,94.98,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,2.5mg,Cuva Health,9012581,cuvahealth.co.uk,94.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,2.5mg,Live Well Weight Loss,9012516,livewellweightloss.co.uk,95.00,2026-10-12,,
+Foundayo,orforglipron,daily tablet,Foundayo,2.5mg,Happy Pharmacy,9012585,happypharmacy.co.uk,103.49,2026-12-02,,
 Foundayo,orforglipron,daily tablet,Foundayo,2.5mg,The Care Pharmacy,9010308,thecarepharmacy.com,104.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,2.5mg,Pharmulous,9012252,pharmulous.co.uk,104.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,2.5mg,Farmeci,9011790,farmeci.com,105.00,2026-10-12,,
@@ -70,7 +72,7 @@ Foundayo,orforglipron,daily tablet,Foundayo,2.5mg,Pharmacy Planet,9012778,pharma
 Foundayo,orforglipron,daily tablet,Foundayo,2.5mg,Swift Doctor,9012809,swift-doctor.com,109.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,2.5mg,Rightangled Pharmacy,9011933,rightangled.com,109.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,2.5mg,Yourpharmacy,9012029,yourpharmacy.uk,112.00,2026-10-12,,
-Foundayo,orforglipron,daily tablet,Foundayo,2.5mg,Happy Pharmacy,9012585,happypharmacy.co.uk,114.99,2026-10-12,,
+Foundayo,orforglipron,daily tablet,Foundayo,2.5mg,Pharmacy + Me,9013270,pharmacyme.co.uk,117.99,2026-12-02,ME5OFF,£5 off for new customers only
 Foundayo,orforglipron,daily tablet,Foundayo,2.5mg,Pillsorted,9011258,pillsorted.com,117.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,2.5mg,Zava,9012701,zavamed.com,117.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,2.5mg,Lloyds Pharmacy,9011437,onlinedoctor.lloydspharmacy.com,118.99,2026-10-12,,
@@ -98,7 +100,7 @@ Foundayo,orforglipron,daily tablet,Foundayo,2.5mg,Trim,9012710,gettrim.co.uk,145
 Foundayo,orforglipron,daily tablet,Foundayo,2.5mg,Pharmacy Online,9011378,pharmacyonline.co.uk,148.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,2.5mg,Chequp,9012707,chequp.com,159.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,Lotus Weight Loss,9011284,lotusweightloss.co.uk,64.00,2026-11-18,LWSAVE,£50 off all doses for new customers
-Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,New Health,9011199,new.co.uk,65.00,2026-11-13,,
+Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,New Health,9011199,new.co.uk,74.00,2026-12-02,,
 Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,Medicine Market place,1116946,medicinemarketplace.com,85.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,Rees Pharmacy,1089262,reespharmacy.co.uk,86.25,2026-12-01,SAVE25,25% off for New and Returning customers
 Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,Curely,9012401,curely.co.uk,89.99,2026-10-12,,
@@ -116,6 +118,7 @@ Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,Pharmacy Planet,9012778,pharma
 Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,Swift Doctor,9012809,swift-doctor.com,119.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,Weprescribe,9012132,weprescribe.co.uk,119.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,Peak Pharmacy,9012214,peakpharmacy.co.uk,120.00,2026-10-12,,
+Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,Happy Pharmacy,9012585,happypharmacy.co.uk,121.49,2026-12-02,,
 Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,Quick Meds,9012521,quickmeds.co.uk,124.95,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,Curate,9012920,curatehealth.co.uk,125.00,2026-11-13,,
 Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,YourDose Pharmacy,9013045,yourdosepharmacy.co.uk,127.00,2026-10-12,,
@@ -129,7 +132,6 @@ Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,Phlo Clinic,9011171,phloclinic
 Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,Click 2 Pharmacy,1033781,click2pharmacy.co.uk,129.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,The Family Chemist,9012915,thefamilychemist.co.uk,129.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,The Independent Pharmacy,9012559,theindependentpharmacy.co.uk,129.99,2026-10-12,,
-Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,Happy Pharmacy,9012585,happypharmacy.co.uk,134.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,Pillsorted,9011258,pillsorted.com,137.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,Lloyds Pharmacy,9011437,onlinedoctor.lloydspharmacy.com,138.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,Pharmacy2U,9010146,pharmacy2u.co.uk,138.99,2026-10-12,,
@@ -138,6 +140,7 @@ Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,MYBMI,9011784,my-bmi.co.uk,139
 Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,Medexpress,9012633,medexpress.co.uk,139.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,Oushk,9012610,oushkpharmacy.com,139.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,Simple Online Pharmacy,9011287,simpleonlinepharmacy.co.uk,139.00,2026-10-12,,
+Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,Pharmacy + Me,9013270,pharmacyme.co.uk,139.99,2026-12-02,ME5OFF,£5 off for new customers only
 Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,Simply Meds Online,9010764,simplymedsonline.co.uk,139.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,Boots Online Doctor,1030075,onlinedoctor.boots.com,149.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,Superdrug,9010736,onlinedoctor.superdrug.com,149.00,2026-10-12,,
@@ -147,7 +150,7 @@ Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,Pharmacy Online,9011378,pharma
 Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,Private Doc,1107567,privatedoc.com,172.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,5.5mg,Chequp,9012707,chequp.com,179.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,9mg,Lotus Weight Loss,9011284,lotusweightloss.co.uk,83.00,2026-11-18,LWSAVE,£50 off all doses for new customers
-Foundayo,orforglipron,daily tablet,Foundayo,9mg,New Health,9011199,new.co.uk,84.00,2026-11-13,,
+Foundayo,orforglipron,daily tablet,Foundayo,9mg,New Health,9011199,new.co.uk,92.00,2026-12-02,,
 Foundayo,orforglipron,daily tablet,Foundayo,9mg,Cuva Health,9012581,cuvahealth.co.uk,94.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,9mg,Rees Pharmacy,1089262,reespharmacy.co.uk,104.25,2026-12-01,SAVE25,25% off for New and Returning customers
 Foundayo,orforglipron,daily tablet,Foundayo,9mg,Medicine Market place,1116946,medicinemarketplace.com,105.00,2026-10-12,,
@@ -165,6 +168,7 @@ Foundayo,orforglipron,daily tablet,Foundayo,9mg,Weprescribe,9012132,weprescribe.
 Foundayo,orforglipron,daily tablet,Foundayo,9mg,Cloud Pharmacy,9012073,cloudpharmacy.co.uk,139.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,9mg,Pharmacy Planet,9012778,pharmacyplanet.com,139.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,9mg,Swift Doctor,9012809,swift-doctor.com,139.00,2026-10-12,,
+Foundayo,orforglipron,daily tablet,Foundayo,9mg,Happy Pharmacy,9012585,happypharmacy.co.uk,143.99,2026-12-02,,
 Foundayo,orforglipron,daily tablet,Foundayo,9mg,Quick Meds,9012521,quickmeds.co.uk,144.95,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,9mg,The Family Chemist,9012915,thefamilychemist.co.uk,144.99,2026-11-13,,
 Foundayo,orforglipron,daily tablet,Foundayo,9mg,Curate,9012920,curatehealth.co.uk,145.00,2026-11-13,,
@@ -180,8 +184,8 @@ Foundayo,orforglipron,daily tablet,Foundayo,9mg,Oushk,9012610,oushkpharmacy.com,
 Foundayo,orforglipron,daily tablet,Foundayo,9mg,Phlo Clinic,9011171,phloclinic.co.uk,159.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,9mg,Yourpharmacy,9012029,yourpharmacy.uk,159.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,9mg,Click 2 Pharmacy,1033781,click2pharmacy.co.uk,159.99,2026-10-12,,
-Foundayo,orforglipron,daily tablet,Foundayo,9mg,Happy Pharmacy,9012585,happypharmacy.co.uk,159.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,9mg,The Independent Pharmacy,9012559,theindependentpharmacy.co.uk,159.99,2026-10-12,,
+Foundayo,orforglipron,daily tablet,Foundayo,9mg,Pharmacy + Me,9013270,pharmacyme.co.uk,161.99,2026-12-02,ME5OFF,£5 off for new customers only
 Foundayo,orforglipron,daily tablet,Foundayo,9mg,Peak Pharmacy,9012214,peakpharmacy.co.uk,165.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,9mg,Pillsorted,9011258,pillsorted.com,167.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,9mg,Boots Online Doctor,1030075,onlinedoctor.boots.com,169.00,2026-10-12,,
@@ -196,7 +200,7 @@ Foundayo,orforglipron,daily tablet,Foundayo,9mg,Assured Pharmacy,1121967,assured
 Foundayo,orforglipron,daily tablet,Foundayo,9mg,Pharmacy Online,9011378,pharmacyonline.co.uk,198.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,9mg,Chequp,9012707,chequp.com,199.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,14.5mg,Lotus Weight Loss,9011284,lotusweightloss.co.uk,111.00,2026-11-18,LWSAVE,£50 off all doses for new customers
-Foundayo,orforglipron,daily tablet,Foundayo,14.5mg,New Health,9011199,new.co.uk,112.00,2026-11-13,,
+Foundayo,orforglipron,daily tablet,Foundayo,14.5mg,New Health,9011199,new.co.uk,120.00,2026-12-02,,
 Foundayo,orforglipron,daily tablet,Foundayo,14.5mg,Rees Pharmacy,1089262,reespharmacy.co.uk,126.75,2026-12-01,SAVE25,25% off for New and Returning customers
 Foundayo,orforglipron,daily tablet,Foundayo,14.5mg,Medicine Market place,1116946,medicinemarketplace.com,130.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,14.5mg,Curely,9012401,curely.co.uk,139.99,2026-10-12,,
@@ -215,6 +219,7 @@ Foundayo,orforglipron,daily tablet,Foundayo,14.5mg,Pharmulous,9012252,pharmulous
 Foundayo,orforglipron,daily tablet,Foundayo,14.5mg,Weprescribe,9012132,weprescribe.co.uk,164.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,14.5mg,Curate,9012920,curatehealth.co.uk,165.00,2026-11-13,,
 Foundayo,orforglipron,daily tablet,Foundayo,14.5mg,Cured Pharmacy,9012511,curedpharmacy.com,165.00,2026-10-12,,
+Foundayo,orforglipron,daily tablet,Foundayo,14.5mg,Happy Pharmacy,9012585,happypharmacy.co.uk,166.49,2026-12-02,,
 Foundayo,orforglipron,daily tablet,Foundayo,14.5mg,YourDose Pharmacy,9013045,yourdosepharmacy.co.uk,167.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,14.5mg,Asda,1116105,onlinedoctor.asda.com,167.97,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,14.5mg,Cloud Pharmacy,9012073,cloudpharmacy.co.uk,169.00,2026-10-12,,
@@ -227,7 +232,7 @@ Foundayo,orforglipron,daily tablet,Foundayo,14.5mg,Pharmacy2U,9010146,pharmacy2u
 Foundayo,orforglipron,daily tablet,Foundayo,14.5mg,Zava,9012701,zavamed.com,178.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,14.5mg,Medexpress,9012633,medexpress.co.uk,179.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,14.5mg,Oushk,9012610,oushkpharmacy.com,179.00,2026-10-12,,
-Foundayo,orforglipron,daily tablet,Foundayo,14.5mg,Happy Pharmacy,9012585,happypharmacy.co.uk,184.99,2026-10-12,,
+Foundayo,orforglipron,daily tablet,Foundayo,14.5mg,Pharmacy + Me,9013270,pharmacyme.co.uk,183.99,2026-12-02,ME5OFF,£5 off for new customers only
 Foundayo,orforglipron,daily tablet,Foundayo,14.5mg,Pillsorted,9011258,pillsorted.com,187.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,14.5mg,Boots Online Doctor,1030075,onlinedoctor.boots.com,189.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,14.5mg,Chemist4U,9011784,chemist-4-u.com,189.00,2026-10-12,,
@@ -245,7 +250,7 @@ Foundayo,orforglipron,daily tablet,Foundayo,14.5mg,Assured Pharmacy,1121967,assu
 Foundayo,orforglipron,daily tablet,Foundayo,14.5mg,Pharmacy Online,9011378,pharmacyonline.co.uk,228.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,14.5mg,Chequp,9012707,chequp.com,229.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,Lotus Weight Loss,9011284,lotusweightloss.co.uk,111.00,2026-11-18,LWSAVE,£50 off all doses for new customers
-Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,New Health,9011199,new.co.uk,112.00,2026-11-13,,
+Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,New Health,9011199,new.co.uk,120.00,2026-12-02,,
 Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,Medicine Market place,1116946,medicinemarketplace.com,130.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,Rees Pharmacy,1089262,reespharmacy.co.uk,134.25,2026-12-01,SAVE25,25% off for New and Returning customers
 Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,Live Well Weight Loss,9012516,livewellweightloss.co.uk,140.00,2026-10-12,,
@@ -264,6 +269,7 @@ Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,The Family Chemist,9012915,th
 Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,Weprescribe,9012132,weprescribe.co.uk,169.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,Quick Meds,9012521,quickmeds.co.uk,174.95,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,Pharmulous,9012252,pharmulous.co.uk,174.99,2026-10-12,,
+Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,Happy Pharmacy,9012585,happypharmacy.co.uk,175.49,2026-12-02,,
 Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,Cloud Pharmacy,9012073,cloudpharmacy.co.uk,179.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,Swift Doctor,9012809,swift-doctor.com,179.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,Peak Pharmacy,9012214,peakpharmacy.co.uk,180.00,2026-10-12,,
@@ -272,7 +278,6 @@ Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,YourDose Pharmacy,9013045,you
 Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,Asda,1116105,onlinedoctor.asda.com,187.97,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,Oushk,9012610,oushkpharmacy.com,189.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,Yourpharmacy,9012029,yourpharmacy.uk,189.00,2026-10-12,,
-Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,Happy Pharmacy,9012585,happypharmacy.co.uk,194.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,Trim,9012710,gettrim.co.uk,195.00,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,Pillsorted,9011258,pillsorted.com,197.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,Zava,9012701,zavamed.com,197.99,2026-10-12,,
@@ -290,12 +295,13 @@ Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,Click 2 Pharmacy,1033781,clic
 Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,Simply Meds Online,9010764,simplymedsonline.co.uk,199.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,The Independent Pharmacy,9012559,theindependentpharmacy.co.uk,199.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,Private Doc,1107567,privatedoc.com,201.00,2026-10-12,,
+Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,Pharmacy + Me,9013270,pharmacyme.co.uk,205.99,2026-12-02,ME5OFF,£5 off for new customers only
 Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,Assured Pharmacy,1121967,assuredpharmacy.co.uk,219.95,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,Pharmacy Online,9011378,pharmacyonline.co.uk,228.99,2026-10-12,,
 Foundayo,orforglipron,daily tablet,Foundayo,17.2mg,Chequp,9012707,chequp.com,229.00,2026-10-12,,
-Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,New Health,9011199,new.co.uk,90.00,2026-11-13,MedEazy9,£9 off all doses for new customers
 Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,Medicine Market place,1116946,medicinemarketplace.com,99.00,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,Lotus Weight Loss,9011284,lotusweightloss.co.uk,104.00,2026-11-18,LWSAVE,for £50 off all doses for new customers
+Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,New Health,9011199,new.co.uk,111.00,2026-12-02,MedEazy9,£9 off all doses for new customers
 Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,Rees Pharmacy,1089262,reespharmacy.co.uk,112.49,2026-12-01,SAVE25,25% off for New and Returning customers
 Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,Farmeci,9011790,farmeci.com,118.90,2026-10-04,MEDFARM10,18% off New Customers Only
 Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,My London Pharmacy,9012851,mylondonpharmacy.co.uk,118.90,2026-10-04,MEDMLP10,18% off New Customers Only
@@ -303,6 +309,7 @@ Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,Assured Pharmacy,1121967,as
 Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,E-Surgery,9012167,e-surgery.com,119.95,2026-10-04,Click the Pharmacy name for up to 22% off,Up to 22% off
 Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,Livewell Dispensary,1103544,livewelldispensary.co.uk,120.70,2026-10-28,MEDEAZY50,£50 off new customers only
 Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,Curely,9012401,curely.co.uk,121.00,2026-10-12,,
+Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,Pharmacy + Me,9013270,pharmacyme.co.uk,124.99,2026-12-02,ME5OFF,£5 off for new customers only
 Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,Pharmacy Planet,9012778,pharmacyplanet.com,128.00,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,Oushk,9012610,oushkpharmacy.com,129.00,2026-10-04,EAZY40 and EAZY15,"£40 off New Customers, £15 off Returning"
 Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,Everslim,9012643,everslim.co.uk,129.99,2026-10-12,MONJ20,£20 off for new customers
@@ -310,6 +317,7 @@ Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,YourDose Pharmacy,9013045,y
 Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,Cuva Health,9012581,cuvahealth.co.uk,133.99,2026-10-04,MED6,£6 Off for New Customers Only
 Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,Fylde Clinic,9012835,fyldeclinic.co.uk,134.00,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,Yourpharmacy,9012029,yourpharmacy.uk,134.40,2026-10-04,MED20,20% Off
+Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,Happy Pharmacy,9012585,happypharmacy.co.uk,134.99,2026-12-02,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,Trim,9012710,gettrim.co.uk,135.00,2026-10-04,Click on pharmacy name for £30 off,£30 Off New Customers Only
 Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,Asda,1116105,onlinedoctor.asda.com,135.47,2026-11-30,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,Pills2U,9012634,pills2u.co.uk,135.99,2026-10-04,MedEazy,£10 off first orders and free delivery
@@ -333,7 +341,6 @@ Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,Chemist4U,9011784,chemist-4
 Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,Zava,9012701,zavamed.com,148.99,2026-10-12,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,Pillsorted,9011258,pillsorted.com,149.00,2026-11-13,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,Ashcroft Pharmacy,9012896,ashcroftpharmacy.co.uk,149.99,2026-10-04,,
-Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,Happy Pharmacy,9012585,happypharmacy.co.uk,149.99,2026-10-12,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,SheMed,9012578,shemed.co.uk,154.00,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,Peak Pharmacy,9012214,peakpharmacy.co.uk,157.00,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,Get A Drip,9012347,getadrip.shop,159.00,2026-10-12,,
@@ -367,10 +374,11 @@ Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,Medicspot,9012559,medicspot
 Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,Numan,9011408,numan.com,199.00,2026-11-13,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,2.5mg,Voy,9012134,joinvoy.com,214.00,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,Lotus Weight Loss,9011284,lotusweightloss.co.uk,118.00,2026-11-18,LWSAVE,for £50 off all doses for new customers
-Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,New Health,9011199,new.co.uk,121.00,2026-11-13,MedEazy9,£9 off all doses for new customers
+Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,New Health,9011199,new.co.uk,126.00,2026-12-02,MedEazy9,£9 off all doses for new customers
 Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,Livewell Dispensary,1103544,livewelldispensary.co.uk,136.00,2026-10-28,MEDEAZY50,£50 off new customers only
 Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,Rees Pharmacy,1089262,reespharmacy.co.uk,138.74,2026-12-01,SAVE25,25% off for New and Returning customers
 Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,E-Surgery,9012167,e-surgery.com,139.95,2026-10-04,Click the Pharmacy name for up to 22% off,Up to 22% off
+Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,Pharmacy + Me,9013270,pharmacyme.co.uk,142.99,2026-12-02,ME5OFF,£5 off for new customers only
 Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,Farmeci,9011790,farmeci.com,146.78,2026-10-04,MEDFARM10,18% off New Customers Only
 Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,My London Pharmacy,9012851,mylondonpharmacy.co.uk,146.78,2026-10-04,MEDMLP10,18% off New Customers Only
 Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,Oushk,9012610,oushkpharmacy.com,149.00,2026-10-04,EAZY40 and EAZY15,"£40 off New Customers, £15 off Returning"
@@ -394,6 +402,7 @@ Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,Trim,9012710,gettrim.co.uk,16
 Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,Tribelle,9012688,tribelle.co.uk,168.00,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,Medino,9011921,medino.com,169.99,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,Pharmacy Online,9011378,pharmacyonline.co.uk,169.99,2026-10-04,,
+Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,Happy Pharmacy,9012585,happypharmacy.co.uk,170.99,2026-12-02,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,Peak Pharmacy,9012214,peakpharmacy.co.uk,172.00,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,Click 2 Pharmacy,1033781,click2pharmacy.co.uk,173.99,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,Cuva Health,9012581,cuvahealth.co.uk,173.99,2026-10-04,MED6,£6 Off for New Customers Only
@@ -411,7 +420,6 @@ Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,Oxford Online Pharmacy,901220
 Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,Asda,1116105,onlinedoctor.asda.com,188.97,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,Quick Meds,9012521,quickmeds.co.uk,189.95,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,Click Pharmacy,9011460,clickpharmacy.co.uk,189.99,2026-10-04,,
-Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,Happy Pharmacy,9012585,happypharmacy.co.uk,189.99,2026-10-12,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,Lloyds Pharmacy,9011437,onlinedoctor.lloydspharmacy.com,189.99,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,Pharmacy2U,9010146,pharmacy2u.co.uk,189.99,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,Simply Meds Online,9010764,simplymedsonline.co.uk,189.99,2026-10-04,,
@@ -439,11 +447,12 @@ Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,Medicspot,9012559,medicspot.c
 Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,Juniper,9011842,myjuniper.co.uk,229.00,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,Numan,9011408,numan.com,229.00,2026-11-13,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,5mg,Voy,9012134,joinvoy.com,244.00,2026-10-04,,
-Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,New Health,9011199,new.co.uk,169.00,2026-11-13,MedEazy9,£9 off all doses for new customers
 Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,Lotus Weight Loss,9011284,lotusweightloss.co.uk,171.00,2026-11-18,LWSAVE,for £50 off all doses for new customers
 Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,Medicine Market place,1116946,medicinemarketplace.com,178.00,2026-10-04,,
+Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,New Health,9011199,new.co.uk,178.00,2026-12-02,MedEazy9,£9 off all doses for new customers
 Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,Rees Pharmacy,1089262,reespharmacy.co.uk,179.99,2026-12-01,SAVE25,25% off for New and Returning customers
 Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,Livewell Dispensary,1103544,livewelldispensary.co.uk,187.15,2026-10-28,MEDEAZY50,£50 off new customers only
+Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,Pharmacy + Me,9013270,pharmacyme.co.uk,194.99,2026-12-02,ME5OFF,£5 off for new customers only
 Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,Farmeci,9011790,farmeci.com,195.98,2026-10-04,MEDFARM10,18% off New Customers Only
 Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,My London Pharmacy,9012851,mylondonpharmacy.co.uk,195.98,2026-10-04,MEDMLP10,18% off New Customers Only
 Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,E-Surgery,9012167,e-surgery.com,199.95,2026-10-04,Click the Pharmacy name for up to 22% off,Up to 22% off
@@ -466,6 +475,7 @@ Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,Live Well Weight Loss,90125
 Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,Pharmacy Advance,9012423,pharmacyadvance.co.uk,220.99,2026-11-30,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,Click 2 Pharmacy,1033781,click2pharmacy.co.uk,222.99,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,Ashcroft Pharmacy,9012896,ashcroftpharmacy.co.uk,224.99,2026-10-04,,
+Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,Happy Pharmacy,9012585,happypharmacy.co.uk,224.99,2026-12-02,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,Pharmacy Express,9012468,pharmacy-express.co.uk,224.99,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,The Care Pharmacy,9010308,thecarepharmacy.com,224.99,2026-10-04,TCP10,£10 Off
 Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,Cuva Health,9012581,cuvahealth.co.uk,225.99,2026-10-04,MED6,£6 Off for New Customers Only
@@ -490,7 +500,6 @@ Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,Asda,1116105,onlinedoctor.a
 Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,MSH Weight Loss,1039469,mshweightloss.co.uk,249.00,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,Morrisons Clinic,9011171,clinic.morrisons.com,249.00,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,Phlo Clinic,9011171,phloclinic.co.uk,249.00,2026-10-04,,
-Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,Happy Pharmacy,9012585,happypharmacy.co.uk,249.99,2026-10-12,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,Lloyds Pharmacy,9011437,onlinedoctor.lloydspharmacy.com,249.99,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,Medexpress,9012633,medexpress.co.uk,249.99,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,Medino,9011921,medino.com,249.99,2026-10-04,,
@@ -512,14 +521,15 @@ Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,Medicspot,9012559,medicspot
 Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,Juniper,9011842,myjuniper.co.uk,279.00,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,Numan,9011408,numan.com,279.00,2026-11-13,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,7.5mg,Voy,9012134,joinvoy.com,294.00,2026-10-04,,
-Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,New Health,9011199,new.co.uk,189.00,2026-11-13,MedEazy9,£9 off all doses for new customers
 Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,Lotus Weight Loss,9011284,lotusweightloss.co.uk,196.00,2026-11-18,LWSAVE,for £50 off all doses for new customers
 Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,Medicine Market place,1116946,medicinemarketplace.com,198.00,2026-10-04,,
+Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,New Health,9011199,new.co.uk,202.00,2026-12-02,MedEazy9,£9 off all doses for new customers
 Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,Rees Pharmacy,1089262,reespharmacy.co.uk,202.49,2026-12-01,SAVE25,25% off for New and Returning customers
 Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,Livewell Dispensary,1103544,livewelldispensary.co.uk,211.45,2026-10-28,MEDEAZY50,£50 off new customers only
 Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,Farmeci,9011790,farmeci.com,212.38,2026-10-04,MEDFARM10,18% off New Customers Only
 Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,My London Pharmacy,9012851,mylondonpharmacy.co.uk,212.38,2026-10-04,MEDMLP10,18% off New Customers Only
 Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,Yourpharmacy,9012029,yourpharmacy.uk,220.00,2026-10-04,MED20,20% Off
+Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,Pharmacy + Me,9013270,pharmacyme.co.uk,220.99,2026-12-02,ME5OFF,£5 off for new customers only
 Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,E-Surgery,9012167,e-surgery.com,229.95,2026-10-04,Click the Pharmacy name for up to 22% off,Up to 22% off
 Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,Pharmacy Planet,9012778,pharmacyplanet.com,230.00,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,Pills2U,9012634,pills2u.co.uk,233.99,2026-10-04,MedEazy,£10 off first orders and free delivery
@@ -532,6 +542,7 @@ Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,Oushk,9012610,oushkpharmacy.
 Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,Swift Doctor,9012809,swift-doctor.com,239.00,2026-10-04,SWIFTD5 and SWIFTD10,Spend £99 for £5 off or £149 for £10 off
 Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,IQ Doctor,9010411,iqdoctor.co.uk,239.99,2026-11-13,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,Pharmulous,9012252,pharmulous.co.uk,239.99,2026-10-04,,
+Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,Happy Pharmacy,9012585,happypharmacy.co.uk,242.99,2026-12-02,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,Live Well Weight Loss,9012516,livewellweightloss.co.uk,244.00,2026-10-04,FIRST5,£5 off for all customers
 Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,Pharmacy Advance,9012423,pharmacyadvance.co.uk,244.99,2026-11-30,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,Pharmacy Express,9012468,pharmacy-express.co.uk,244.99,2026-10-04,,
@@ -552,7 +563,6 @@ Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,Curely,9012401,curely.co.uk,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,Weprescribe,9012132,weprescribe.co.uk,264.99,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,Zava,9012701,zavamed.com,268.99,2026-10-12,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,Click Pharmacy,9011460,clickpharmacy.co.uk,269.99,2026-10-04,,
-Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,Happy Pharmacy,9012585,happypharmacy.co.uk,269.99,2026-10-12,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,Medino,9011921,medino.com,269.99,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,Pharmacy Online,9011378,pharmacyonline.co.uk,269.99,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,Peak Pharmacy,9012214,peakpharmacy.co.uk,274.00,2026-10-04,,
@@ -585,14 +595,15 @@ Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,Superdrug,9010736,onlinedoct
 Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,Juniper,9011842,myjuniper.co.uk,304.00,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,Numan,9011408,numan.com,309.00,2026-11-13,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,10mg,Voy,9012134,joinvoy.com,324.00,2026-10-04,,
-Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,New Health,9011199,new.co.uk,203.00,2026-11-13,MedEazy9,£9 off all doses for new customers
 Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,Rees Pharmacy,1089262,reespharmacy.co.uk,209.99,2026-12-01,SAVE25,25% off for New and Returning customers
 Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,Medicine Market place,1116946,medicinemarketplace.com,212.00,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,Lotus Weight Loss,9011284,lotusweightloss.co.uk,218.00,2026-11-18,LWSAVE,for £50 off all doses for new customers
+Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,New Health,9011199,new.co.uk,219.00,2026-12-02,MedEazy9,£9 off all doses for new customers
 Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,Livewell Dispensary,1103544,livewelldispensary.co.uk,228.70,2026-10-28,MEDEAZY50,£50 off new customers only
 Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,Farmeci,9011790,farmeci.com,228.78,2026-10-04,MEDFARM10,18% off New Customers Only
 Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,My London Pharmacy,9012851,mylondonpharmacy.co.uk,228.78,2026-10-04,MEDMLP10,18% off New Customers Only
 Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,Yourpharmacy,9012029,yourpharmacy.uk,231.20,2026-10-04,MED20,20% Off
+Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,Pharmacy + Me,9013270,pharmacyme.co.uk,240.99,2026-12-02,ME5OFF,£5 off for new customers only
 Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,AYP Healthcare,9011523,ayp.healthcare,247.99,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,E-Surgery,9012167,e-surgery.com,249.95,2026-10-04,Click the Pharmacy name for up to 22% off,Up to 22% off
 Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,Fylde Clinic,9012835,fyldeclinic.co.uk,250.00,2026-10-04,,
@@ -604,6 +615,7 @@ Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,Swift Doctor,9012809,swift
 Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,IQ Doctor,9010411,iqdoctor.co.uk,259.99,2026-11-13,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,Pharmulous,9012252,pharmulous.co.uk,259.99,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,Oushk,9012610,oushkpharmacy.com,260.00,2026-10-04,EAZY40 and EAZY15,"£40 off New Customers, £15 off Returning"
+Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,Happy Pharmacy,9012585,happypharmacy.co.uk,260.99,2026-12-02,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,Live Well Weight Loss,9012516,livewellweightloss.co.uk,264.00,2026-10-04,FIRST5,£5 off for all customers
 Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,Pharmacy Advance,9012423,pharmacyadvance.co.uk,264.99,2026-11-30,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,Pharmacy Express,9012468,pharmacy-express.co.uk,264.99,2026-10-04,,
@@ -626,7 +638,6 @@ Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,Oxford Online Pharmacy,901
 Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,Zava,9012701,zavamed.com,288.99,2026-10-12,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,Curely,9012401,curely.co.uk,289.00,2026-10-12,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,Click Pharmacy,9011460,clickpharmacy.co.uk,289.99,2026-10-04,,
-Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,Happy Pharmacy,9012585,happypharmacy.co.uk,289.99,2026-10-12,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,Pharmacy Online,9011378,pharmacyonline.co.uk,289.99,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,Pharmacy2U,9010146,pharmacy2u.co.uk,289.99,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,Rightangled Pharmacy,9011933,rightangled.com,289.99,2026-10-04,,
@@ -658,14 +669,15 @@ Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,Superdrug,9010736,onlinedo
 Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,Juniper,9011842,myjuniper.co.uk,329.00,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,Numan,9011408,numan.com,329.00,2026-11-13,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,12.5mg,Voy,9012134,joinvoy.com,344.00,2026-10-04,,
-Mounjaro,tirzepatide,weekly injection,Mounjaro,15mg,New Health,9011199,new.co.uk,220.00,2026-11-13,MedEazy9,£9 off all doses for new customers
 Mounjaro,tirzepatide,weekly injection,Mounjaro,15mg,Rees Pharmacy,1089262,reespharmacy.co.uk,224.99,2026-12-01,SAVE25,25% off for New and Returning customers
 Mounjaro,tirzepatide,weekly injection,Mounjaro,15mg,Medicine Market place,1116946,medicinemarketplace.com,229.00,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,15mg,Lotus Weight Loss,9011284,lotusweightloss.co.uk,234.00,2026-11-18,LWSAVE,for £50 off all doses for new customers
 Mounjaro,tirzepatide,weekly injection,Mounjaro,15mg,Yourpharmacy,9012029,yourpharmacy.uk,238.40,2026-10-04,MED20,20% Off
+Mounjaro,tirzepatide,weekly injection,Mounjaro,15mg,New Health,9011199,new.co.uk,239.00,2026-12-02,MedEazy9,£9 off all doses for new customers
 Mounjaro,tirzepatide,weekly injection,Mounjaro,15mg,Farmeci,9011790,farmeci.com,245.18,2026-10-04,MEDFARM10,18% off New Customers Only
 Mounjaro,tirzepatide,weekly injection,Mounjaro,15mg,My London Pharmacy,9012851,mylondonpharmacy.co.uk,245.18,2026-10-04,MEDMLP10,18% off New Customers Only
 Mounjaro,tirzepatide,weekly injection,Mounjaro,15mg,Livewell Dispensary,1103544,livewelldispensary.co.uk,248.50,2026-10-28,MEDEAZY50,£50 off new customers only
+Mounjaro,tirzepatide,weekly injection,Mounjaro,15mg,Pharmacy + Me,9013270,pharmacyme.co.uk,259.99,2026-12-02,ME5OFF,£5 off for new customers only
 Mounjaro,tirzepatide,weekly injection,Mounjaro,15mg,Trim,9012710,gettrim.co.uk,265.00,2026-10-04,Click on pharmacy name for £30 off,£30 Off New Customers Only
 Mounjaro,tirzepatide,weekly injection,Mounjaro,15mg,E-Surgery,9012167,e-surgery.com,265.95,2026-10-04,Click the Pharmacy name for up to 22% off,Up to 22% off
 Mounjaro,tirzepatide,weekly injection,Mounjaro,15mg,AYP Healthcare,9011523,ayp.healthcare,269.99,2026-10-04,,
@@ -685,6 +697,7 @@ Mounjaro,tirzepatide,weekly injection,Mounjaro,15mg,Pharmacy Advance,9012423,pha
 Mounjaro,tirzepatide,weekly injection,Mounjaro,15mg,Pharmacy Express,9012468,pharmacy-express.co.uk,284.99,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,15mg,Tribelle,9012688,tribelle.co.uk,285.00,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,15mg,Cured Pharmacy,9012511,curedpharmacy.com,287.00,2026-10-04,,
+Mounjaro,tirzepatide,weekly injection,Mounjaro,15mg,Happy Pharmacy,9012585,happypharmacy.co.uk,287.99,2026-12-02,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,15mg,Click 2 Pharmacy,1033781,click2pharmacy.co.uk,288.99,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,15mg,Cuva Health,9012581,cuvahealth.co.uk,288.99,2026-10-04,MED6,£6 Off for New Customers Only
 Mounjaro,tirzepatide,weekly injection,Mounjaro,15mg,Pillsorted,9011258,pillsorted.com,289.00,2026-10-04,,
@@ -715,7 +728,6 @@ Mounjaro,tirzepatide,weekly injection,Mounjaro,15mg,Fella,9013085,fellahealth.co
 Mounjaro,tirzepatide,weekly injection,Mounjaro,15mg,MSH Weight Loss,1039469,mshweightloss.co.uk,319.00,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,15mg,Morrisons Clinic,9011171,clinic.morrisons.com,319.00,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,15mg,Phlo Clinic,9011171,phloclinic.co.uk,319.00,2026-10-04,,
-Mounjaro,tirzepatide,weekly injection,Mounjaro,15mg,Happy Pharmacy,9012585,happypharmacy.co.uk,319.99,2026-10-12,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,15mg,Medino,9011921,medino.com,319.99,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,15mg,Pharmica,9012030,pharmica.co.uk,319.99,2026-10-04,,
 Mounjaro,tirzepatide,weekly injection,Mounjaro,15mg,Simple Online Pharmacy,9011287,simpleonlinepharmacy.co.uk,319.99,2026-10-04,,
@@ -813,6 +825,7 @@ Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.25mg,Pharmacy P
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.25mg,Morrisons Clinic,9011171,clinic.morrisons.com,69.00,2026-10-12,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.25mg,Phlo Clinic,9011171,phloclinic.co.uk,69.00,2026-10-12,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.25mg,Medexpress,9012633,medexpress.co.uk,69.99,2026-11-13,,
+Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.25mg,Pharmacy + Me,9013270,pharmacyme.co.uk,75.99,2026-12-02,ME5OFF,£5 off for new customers only
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.25mg,SheMed,9012578,shemed.co.uk,79.00,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.25mg,Ashcroft Pharmacy,9012896,ashcroftpharmacy.co.uk,79.99,2026-11-13,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.25mg,Everslim,9012643,everslim.co.uk,79.99,2026-10-13,WEGOVY20,£20 off for new customers
@@ -825,6 +838,7 @@ Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.25mg,Medicspot,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.25mg,Superdrug,9010736,onlinedoctor.superdrug.com,89.00,2026-11-13,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.25mg,Zava,9012701,zavamed.com,89.00,2026-10-12,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.25mg,Assured Pharmacy,1121967,assuredpharmacy.co.uk,89.95,2026-10-04,,
+Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.25mg,Happy Pharmacy,9012585,happypharmacy.co.uk,89.99,2026-12-02,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.25mg,Dr Weightmans,1092500,drweightmans.com,90.00,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.25mg,Farmeci,9011790,farmeci.com,91.00,2026-10-04,MEDFARM10,10% off New Customers Only
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.25mg,My London Pharmacy,9012851,mylondonpharmacy.co.uk,91.00,2026-10-04,MEDMLP10,10% off New Customers Only
@@ -847,7 +861,6 @@ Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.25mg,Curely,901
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.25mg,Pharmacy Express,9012468,pharmacy-express.co.uk,99.49,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.25mg,The Independent Pharmacy,9012559,theindependentpharmacy.co.uk,99.79,2026-10-12,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.25mg,Click Pharmacy,9011460,clickpharmacy.co.uk,99.99,2026-10-12,,
-Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.25mg,Happy Pharmacy,9012585,happypharmacy.co.uk,99.99,2026-10-12,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.25mg,Lloyds Pharmacy,9011437,onlinedoctor.lloydspharmacy.com,99.99,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.25mg,Medino,9011921,medino.com,99.99,2026-10-12,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.25mg,Pharmacy Online,9011378,pharmacyonline.co.uk,99.99,2026-10-04,,
@@ -883,6 +896,7 @@ Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.25mg,health exp
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.25mg,Treated,9010946,uk.treated.com,169.95,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.5mg,New Health,9011199,new.co.uk,61.00,2026-11-13,MedEazy9,£9 off all doses for new customers
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.5mg,Lotus Weight Loss,9011284,lotusweightloss.co.uk,66.50,2026-11-18,LWSAVE,£50 off all doses for new customers
+Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.5mg,Pharmacy + Me,9013270,pharmacyme.co.uk,75.99,2026-12-02,ME5OFF,£5 off for new customers only
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.5mg,Ashcroft Pharmacy,9012896,ashcroftpharmacy.co.uk,89.99,2026-11-13,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.5mg,Cuva Health,9012581,cuvahealth.co.uk,89.99,2026-10-04,MED6,£6 off for New Customers Only
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.5mg,Medicine Market place,1116946,medicinemarketplace.com,92.00,2026-10-04,,
@@ -892,6 +906,7 @@ Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.5mg,Rees Pharma
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.5mg,Fylde Clinic,9012835,fyldeclinic.co.uk,98.00,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.5mg,Pillsorted,9011258,pillsorted.com,98.00,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.5mg,AYP Healthcare,9011523,ayp.healthcare,98.99,2026-10-04,,
+Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.5mg,Happy Pharmacy,9012585,happypharmacy.co.uk,98.99,2026-12-02,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.5mg,Swift Doctor,9012809,swift-doctor.com,99.00,2026-10-04,SWIFTD5 and SWIFTD10,Spend £99 for £5 off or £149 for £10 off
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.5mg,Medino,9011921,medino.com,99.99,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.5mg,Dr Weightmans,1092500,drweightmans.com,100.00,2026-10-04,,
@@ -909,7 +924,6 @@ Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.5mg,Medicspot,9
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.5mg,YourDose Pharmacy,9013045,yourdosepharmacy.co.uk,109.00,2026-10-04,YD10,£10 off with free delivery for new customers
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.5mg,Curely,9012401,curely.co.uk,109.99,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.5mg,Everslim,9012643,everslim.co.uk,109.99,2026-10-13,WEGOVY20,£20 off for new customers
-Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.5mg,Happy Pharmacy,9012585,happypharmacy.co.uk,109.99,2026-10-12,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.5mg,Simply Meds Online,9010764,simplymedsonline.co.uk,109.99,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.5mg,Peak Pharmacy,9012214,peakpharmacy.co.uk,110.00,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.5mg,Farmeci,9011790,farmeci.com,114.00,2026-10-04,MEDFARM10,10% off New Customers Only
@@ -957,6 +971,7 @@ Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.5mg,health expr
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,0.5mg,Treated,9010946,uk.treated.com,169.95,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1mg,New Health,9011199,new.co.uk,65.00,2026-11-13,MedEazy9,£9 off all doses for new customers
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1mg,Lotus Weight Loss,9011284,lotusweightloss.co.uk,70.00,2026-11-18,LWSAVE,£50 off all doses for new customers
+Wegovy injection,semaglutide,weekly injection,Wegovy injection,1mg,Pharmacy + Me,9013270,pharmacyme.co.uk,75.99,2026-12-02,ME5OFF,£5 off for new customers only
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1mg,Medicine Market place,1116946,medicinemarketplace.com,92.00,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1mg,Pills2U,9012634,pills2u.co.uk,94.99,2026-10-04,MedEazy,£10 off first orders and free delivery
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1mg,Cuva Health,9012581,cuvahealth.co.uk,95.99,2026-10-04,MED6,£6 off for New Customers Only
@@ -974,6 +989,7 @@ Wegovy injection,semaglutide,weekly injection,Wegovy injection,1mg,Everslim,9012
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1mg,Pharmacy Online,9011378,pharmacyonline.co.uk,109.99,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1mg,Dr Weightmans,1092500,drweightmans.com,110.00,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1mg,Tribelle,9012688,tribelle.co.uk,111.00,2026-10-04,,
+Wegovy injection,semaglutide,weekly injection,Wegovy injection,1mg,Happy Pharmacy,9012585,happypharmacy.co.uk,112.49,2026-12-02,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1mg,Farmeci,9011790,farmeci.com,114.00,2026-10-04,MEDFARM10,10% off New Customers Only
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1mg,My London Pharmacy,9012851,mylondonpharmacy.co.uk,114.00,2026-10-04,MEDMLP10,10% off New Customers Only
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1mg,Pharmacy Express,9012468,pharmacy-express.co.uk,114.99,2026-10-04,,
@@ -985,7 +1001,6 @@ Wegovy injection,semaglutide,weekly injection,Wegovy injection,1mg,Curely,901240
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1mg,Pharmulous,9012252,pharmulous.co.uk,119.99,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1mg,Peak Pharmacy,9012214,peakpharmacy.co.uk,120.00,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1mg,Cloud Pharmacy,9012073,cloudpharmacy.co.uk,124.99,2026-10-04,,
-Wegovy injection,semaglutide,weekly injection,Wegovy injection,1mg,Happy Pharmacy,9012585,happypharmacy.co.uk,124.99,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1mg,The Family Chemist,9012915,thefamilychemist.co.uk,124.99,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1mg,Simple Online Pharmacy,9011287,simpleonlinepharmacy.co.uk,125.00,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1mg,IQ Doctor,9010411,iqdoctor.co.uk,127.99,2026-10-04,,
@@ -1037,9 +1052,11 @@ Wegovy injection,semaglutide,weekly injection,Wegovy injection,1.7mg,Dr Weightma
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1.7mg,Pharmacy Planet,9012778,pharmacyplanet.com,125.00,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1.7mg,Swift Doctor,9012809,swift-doctor.com,130.00,2026-10-04,SWIFTD5 and SWIFTD10,Spend £99 for £5 off or £149 for £10 off
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1.7mg,Rees Pharmacy,1089262,reespharmacy.co.uk,131.24,2026-12-01,SAVE25,25% off for New and Returning customers
+Wegovy injection,semaglutide,weekly injection,Wegovy injection,1.7mg,Pharmacy + Me,9013270,pharmacyme.co.uk,131.99,2026-12-02,ME5OFF,£5 off for new customers only
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1.7mg,Pharmacy Online,9011378,pharmacyonline.co.uk,139.99,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1.7mg,Get A Drip,9012347,getadrip.shop,140.00,2026-10-12,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1.7mg,Ashcroft Pharmacy,9012896,ashcroftpharmacy.co.uk,144.99,2026-11-13,,
+Wegovy injection,semaglutide,weekly injection,Wegovy injection,1.7mg,Happy Pharmacy,9012585,happypharmacy.co.uk,148.49,2026-12-02,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1.7mg,AYP Healthcare,9011523,ayp.healthcare,148.99,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1.7mg,Medicspot,9012559,medicspot.co.uk,149.00,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1.7mg,Cloud Pharmacy,9012073,cloudpharmacy.co.uk,149.99,2026-10-04,,
@@ -1058,7 +1075,6 @@ Wegovy injection,semaglutide,weekly injection,Wegovy injection,1.7mg,Quick Meds,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1.7mg,Pharmacy Express,9012468,pharmacy-express.co.uk,159.99,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1.7mg,Pharmulous,9012252,pharmulous.co.uk,159.99,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1.7mg,Peak Pharmacy,9012214,peakpharmacy.co.uk,160.00,2026-10-04,,
-Wegovy injection,semaglutide,weekly injection,Wegovy injection,1.7mg,Happy Pharmacy,9012585,happypharmacy.co.uk,164.99,2026-10-12,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1.7mg,Oxford Online Pharmacy,9012205,oxfordonlinepharmacy.co.uk,168.96,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1.7mg,Asda,1116105,onlinedoctor.asda.com,168.97,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1.7mg,Click 2 Pharmacy,1033781,click2pharmacy.co.uk,168.99,2026-10-04,,
@@ -1103,7 +1119,7 @@ Wegovy injection,semaglutide,weekly injection,Wegovy injection,1.7mg,Voy,9012134
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1.7mg,health express,9011703,healthexpress.co.uk,224.00,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1.7mg,Pharmalogic Chemist,1103968,pharmalogic.co.uk,225.00,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,1.7mg,Treated,9010946,uk.treated.com,249.95,2026-10-04,,
-Wegovy injection,semaglutide,weekly injection,Wegovy injection,2.4mg,New Health,9011199,new.co.uk,102.00,2026-11-13,MedEazy9,£9 off all doses for new customers
+Wegovy injection,semaglutide,weekly injection,Wegovy injection,2.4mg,New Health,9011199,new.co.uk,101.00,2026-12-02,MedEazy9,£9 off all doses for new customers
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,2.4mg,Lotus Weight Loss,9011284,lotusweightloss.co.uk,111.00,2026-11-18,LWSAVE,£50 off all doses for new customers
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,2.4mg,Medicine Market place,1116946,medicinemarketplace.com,135.00,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,2.4mg,Pharmacy Planet,9012778,pharmacyplanet.com,145.00,2026-10-04,,
@@ -1120,8 +1136,10 @@ Wegovy injection,semaglutide,weekly injection,Wegovy injection,2.4mg,The Family 
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,2.4mg,Zava,9012701,zavamed.com,178.99,2026-10-12,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,2.4mg,Peak Pharmacy,9012214,peakpharmacy.co.uk,180.00,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,2.4mg,Pillsorted,9011258,pillsorted.com,185.00,2026-10-04,,
+Wegovy injection,semaglutide,weekly injection,Wegovy injection,2.4mg,Pharmacy + Me,9013270,pharmacyme.co.uk,187.99,2026-12-02,ME5OFF,£5 off for new customers only
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,2.4mg,Oxford Online Pharmacy,9012205,oxfordonlinepharmacy.co.uk,188.96,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,2.4mg,Asda,1116105,onlinedoctor.asda.com,188.97,2026-10-04,,
+Wegovy injection,semaglutide,weekly injection,Wegovy injection,2.4mg,Happy Pharmacy,9012585,happypharmacy.co.uk,188.99,2026-12-02,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,2.4mg,Simple Online Pharmacy,9011287,simpleonlinepharmacy.co.uk,189.00,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,2.4mg,Webmed Pharmacy,9011118,webmedpharmacy.co.uk,189.00,2026-10-12,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,2.4mg,Quick Meds,9012521,quickmeds.co.uk,189.95,2026-10-04,,
@@ -1153,7 +1171,6 @@ Wegovy injection,semaglutide,weekly injection,Wegovy injection,2.4mg,Tribelle,90
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,2.4mg,Ashcroft Pharmacy,9012896,ashcroftpharmacy.co.uk,209.99,2026-11-13,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,2.4mg,Click Pharmacy,9011460,clickpharmacy.co.uk,209.99,2026-10-12,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,2.4mg,Cuva Health,9012581,cuvahealth.co.uk,209.99,2026-10-04,MED6,£6 off for New Customers Only
-Wegovy injection,semaglutide,weekly injection,Wegovy injection,2.4mg,Happy Pharmacy,9012585,happypharmacy.co.uk,209.99,2026-10-12,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,2.4mg,Pharmacy Express,9012468,pharmacy-express.co.uk,209.99,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,2.4mg,Pharmulous,9012252,pharmulous.co.uk,209.99,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,2.4mg,Pills2U,9012634,pills2u.co.uk,209.99,2026-10-04,MedEazy,£10 off first orders and free delivery
@@ -1179,6 +1196,7 @@ Wegovy injection,semaglutide,weekly injection,Wegovy injection,2.4mg,Everslim,90
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,2.4mg,Treated,9010946,uk.treated.com,339.95,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,7.2mg,New Health,9011199,new.co.uk,138.00,2026-11-13,MedEazy9,£9 off all doses for new customers
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,7.2mg,Lotus Weight Loss,9011284,lotusweightloss.co.uk,146.00,2026-11-18,LWSAVE,£50 off all doses for new customers
+Wegovy injection,semaglutide,weekly injection,Wegovy injection,7.2mg,Pharmacy + Me,9013270,pharmacyme.co.uk,189.99,2026-12-02,ME5OFF,£5 off for new customers only
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,7.2mg,Medicine Market place,1116946,medicinemarketplace.com,202.00,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,7.2mg,Medicspot,9012559,medicspot.co.uk,219.00,2026-10-04,,
 Wegovy injection,semaglutide,weekly injection,Wegovy injection,7.2mg,Dr Weightmans,1092500,drweightmans.com,220.00,2026-10-04,,
@@ -1253,6 +1271,7 @@ Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,1.5mg,Pills2U,9012634,pill
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,1.5mg,Pillsorted,9011258,pillsorted.com,97.99,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,1.5mg,Zava,9012701,zavamed.com,97.99,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,1.5mg,AYP Healthcare,9011523,ayp.healthcare,98.99,2026-10-12,,
+Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,1.5mg,Happy Pharmacy,9012585,happypharmacy.co.uk,98.99,2026-12-02,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,1.5mg,Boots Online Doctor,1030075,onlinedoctor.boots.com,99.00,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,1.5mg,Chemist4U,9011784,chemist-4-u.com,99.00,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,1.5mg,Click 2 Pharmacy,1033781,click2pharmacy.co.uk,99.00,2026-10-12,,
@@ -1268,12 +1287,12 @@ Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,1.5mg,Tribelle,9012688,tri
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,1.5mg,Cloud Pharmacy,9012073,cloudpharmacy.co.uk,105.00,2026-10-12,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,1.5mg,Dr Weightmans,1092500,drweightmans.com,105.00,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,1.5mg,The Family Chemist,9012915,thefamilychemist.co.uk,105.00,2026-11-13,,
+Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,1.5mg,Pharmacy + Me,9013270,pharmacyme.co.uk,106.99,2026-12-02,ME5OFF,£5 off for new customers only
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,1.5mg,Cuva Health,9012581,cuvahealth.co.uk,107.00,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,1.5mg,MSH Weight Loss,1039469,mshweightloss.co.uk,109.00,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,1.5mg,Swift Doctor,9012809,swift-doctor.com,109.00,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,1.5mg,YourDose Pharmacy,9013045,yourdosepharmacy.co.uk,109.00,2026-10-04,YD10,£10 off with free delivery for new customers
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,1.5mg,Yourpharmacy,9012029,yourpharmacy.uk,109.00,2026-10-04,,
-Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,1.5mg,Happy Pharmacy,9012585,happypharmacy.co.uk,109.99,2026-10-12,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,1.5mg,IQ Doctor,9010411,iqdoctor.co.uk,109.99,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,1.5mg,Medino,9011921,medino.com,109.99,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,1.5mg,Oxford Online Pharmacy,9012205,oxfordonlinepharmacy.co.uk,109.99,2026-10-04,,
@@ -1313,7 +1332,9 @@ Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,4mg,Second Nature,9013068,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,4mg,Farmeci,9011790,farmeci.com,105.00,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,4mg,My London Pharmacy,9012851,mylondonpharmacy.co.uk,105.00,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,4mg,Pharmacy Online,9011378,pharmacyonline.co.uk,106.00,2026-10-04,,
+Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,4mg,Happy Pharmacy,9012585,happypharmacy.co.uk,107.99,2026-12-02,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,4mg,Pills2U,9012634,pills2u.co.uk,107.99,2026-10-12,,
+Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,4mg,Pharmacy + Me,9013270,pharmacyme.co.uk,108.99,2026-12-02,ME5OFF,£5 off for new customers only
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,4mg,Cuva Health,9012581,cuvahealth.co.uk,109.00,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,4mg,Medicspot,9012559,medicspot.co.uk,109.00,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,4mg,Peak Pharmacy,9012214,peakpharmacy.co.uk,109.00,2026-10-04,,
@@ -1336,7 +1357,6 @@ Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,4mg,Medexpress,9012633,med
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,4mg,Superdrug,9010736,onlinedoctor.superdrug.com,119.00,2026-11-13,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,4mg,Swift Doctor,9012809,swift-doctor.com,119.00,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,4mg,Webmed Pharmacy,9011118,webmedpharmacy.co.uk,119.00,2026-10-04,,
-Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,4mg,Happy Pharmacy,9012585,happypharmacy.co.uk,119.99,2026-10-12,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,4mg,Lloyds Pharmacy,9011437,onlinedoctor.lloydspharmacy.com,119.99,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,4mg,Medino,9011921,medino.com,119.99,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,4mg,Pharmacy2U,9010146,pharmacy2u.co.uk,119.99,2026-10-04,,
@@ -1378,8 +1398,10 @@ Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,9mg,Pharmacy Planet,901277
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,9mg,Farmeci,9011790,farmeci.com,121.00,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,9mg,My London Pharmacy,9012851,mylondonpharmacy.co.uk,121.00,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,9mg,Pills2U,9012634,pills2u.co.uk,123.99,2026-10-12,,
+Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,9mg,Pharmacy + Me,9013270,pharmacyme.co.uk,124.99,2026-12-02,ME5OFF,£5 off for new customers only
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,9mg,Pharmulous,9012252,pharmulous.co.uk,124.99,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,9mg,Cuva Health,9012581,cuvahealth.co.uk,125.00,2026-10-04,,
+Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,9mg,Happy Pharmacy,9012585,happypharmacy.co.uk,125.99,2026-12-02,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,9mg,YourDose Pharmacy,9013045,yourdosepharmacy.co.uk,127.00,2026-10-04,YD10,£10 off with free delivery for new customers
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,9mg,Pillsorted,9011258,pillsorted.com,127.99,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,9mg,Zava,9012701,zavamed.com,127.99,2026-10-04,,
@@ -1395,7 +1417,6 @@ Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,9mg,Pharmacy Express,90124
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,9mg,Dr Weightmans,1092500,drweightmans.com,135.00,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,9mg,Webmed Pharmacy,9011118,webmedpharmacy.co.uk,139.00,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,9mg,Yourpharmacy,9012029,yourpharmacy.uk,139.00,2026-10-04,,
-Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,9mg,Happy Pharmacy,9012585,happypharmacy.co.uk,139.99,2026-10-12,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,9mg,Medino,9011921,medino.com,139.99,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,9mg,Rightangled Pharmacy,9011933,rightangled.com,139.99,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,9mg,The Care Pharmacy,9010308,thecarepharmacy.com,139.99,2026-10-04,,
@@ -1429,12 +1450,13 @@ Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,9mg,Chequp,9012707,chequp.
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,9mg,Juniper,9011842,myjuniper.co.uk,219.00,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,9mg,SheMed,9012578,shemed.co.uk,219.00,2026-10-12,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,9mg,Voy,9012134,joinvoy.com,219.00,2026-10-04,,
+Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,25mg,New Health,9011199,new.co.uk,136.00,2026-12-02,MedEazy9,£9 off all doses for new customers
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,25mg,Lotus Weight Loss,9011284,lotusweightloss.co.uk,139.00,2026-11-18,LWSAVE,£50 off all doses for new customers
-Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,25mg,New Health,9011199,new.co.uk,139.00,2026-11-13,MedEazy9,£9 off all doses for new customers
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,25mg,Rees Pharmacy,1089262,reespharmacy.co.uk,149.25,2026-12-01,SAVE25,25% off for New and Returning customers
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,25mg,Medicine Market place,1116946,medicinemarketplace.com,158.00,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,25mg,AYP Healthcare,9011523,ayp.healthcare,161.99,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,25mg,Cuva Health,9012581,cuvahealth.co.uk,169.00,2026-10-04,,
+Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,25mg,Pharmacy + Me,9013270,pharmacyme.co.uk,169.99,2026-12-02,ME5OFF,£5 off for new customers only
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,25mg,Pharmacy Online,9011378,pharmacyonline.co.uk,169.99,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,25mg,Pharmulous,9012252,pharmulous.co.uk,169.99,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,25mg,Pills2U,9012634,pills2u.co.uk,169.99,2026-10-12,,
@@ -1443,6 +1465,7 @@ Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,25mg,Private Doc,1107567,p
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,25mg,Farmeci,9011790,farmeci.com,172.00,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,25mg,My London Pharmacy,9012851,mylondonpharmacy.co.uk,172.00,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,25mg,Pharmacy Planet,9012778,pharmacyplanet.com,175.00,2026-10-04,,
+Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,25mg,Happy Pharmacy,9012585,happypharmacy.co.uk,175.49,2026-12-02,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,25mg,Curely,9012401,curely.co.uk,177.78,2026-10-12,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,25mg,Medicspot,9012559,medicspot.co.uk,179.00,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,25mg,Swift Doctor,9012809,swift-doctor.com,179.00,2026-10-04,,
@@ -1461,7 +1484,6 @@ Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,25mg,Webmed Pharmacy,90111
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,25mg,The Care Pharmacy,9010308,thecarepharmacy.com,189.99,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,25mg,Second Nature,9013068,secondnature.io,194.00,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,25mg,Quick Meds,9012521,quickmeds.co.uk,194.95,2026-10-04,,
-Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,25mg,Happy Pharmacy,9012585,happypharmacy.co.uk,194.99,2026-10-12,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,25mg,Rightangled Pharmacy,9011933,rightangled.com,194.99,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,25mg,Weprescribe,9012132,weprescribe.co.uk,194.99,2026-10-04,,
 Wegovy pill,oral semaglutide,daily tablet,Wegovy pill,25mg,Curate,9012920,curatehealth.co.uk,195.00,2026-11-13,,
