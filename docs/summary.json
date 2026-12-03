@@ -1,11 +1,11 @@
 {
   "source": "MedEazy (medeazy.co.uk/data)",
   "licence": "CC BY 4.0",
-  "last_checked_date": "2026-12-02",
+  "last_checked_date": "2026-12-03",
   "tracking_since": "2026-10-04",
   "pharmacies_tracked": 78,
   "listings": 1515,
-  "price_changes_recorded": 357,
+  "price_changes_recorded": 417,
   "biggest_gap": {
     "treatment": "Wegovy injection",
     "product": "Wegovy injection",
@@ -21,7 +21,7 @@
     "Mounjaro": 99.0,
     "Orlistat": 25.99,
     "Wegovy injection": 44.0,
-    "Wegovy pill": 59.99
+    "Wegovy pill": 59.0
   },
   "doses": [
     {
@@ -40,7 +40,7 @@
       "dose": "2.5mg",
       "pharmacies": 50,
       "lowest": 64.0,
-      "median": 117.99,
+      "median": 115.49,
       "highest": 159.0,
       "gap": 95.0
     },
@@ -50,7 +50,7 @@
       "dose": "5.5mg",
       "pharmacies": 50,
       "lowest": 64.0,
-      "median": 127.98,
+      "median": 127.48,
       "highest": 179.0,
       "gap": 115.0
     },
@@ -60,7 +60,7 @@
       "dose": "9mg",
       "pharmacies": 50,
       "lowest": 83.0,
-      "median": 147.49,
+      "median": 146.0,
       "highest": 199.0,
       "gap": 116.0
     },
@@ -70,7 +70,7 @@
       "dose": "14.5mg",
       "pharmacies": 50,
       "lowest": 111.0,
-      "median": 169.5,
+      "median": 169.0,
       "highest": 229.0,
       "gap": 118.0
     },
@@ -80,7 +80,7 @@
       "dose": "17.2mg",
       "pharmacies": 50,
       "lowest": 111.0,
-      "median": 186.0,
+      "median": 182.5,
       "highest": 229.0,
       "gap": 118.0
     },
@@ -90,7 +90,7 @@
       "dose": "2.5mg",
       "pharmacies": 74,
       "lowest": 99.0,
-      "median": 146.99,
+      "median": 145.0,
       "highest": 214.0,
       "gap": 115.0
     },
@@ -100,7 +100,7 @@
       "dose": "5mg",
       "pharmacies": 74,
       "lowest": 118.0,
-      "median": 179.0,
+      "median": 178.99,
       "highest": 244.0,
       "gap": 126.0
     },
@@ -110,7 +110,7 @@
       "dose": "7.5mg",
       "pharmacies": 74,
       "lowest": 171.0,
-      "median": 238.5,
+      "median": 236.5,
       "highest": 294.0,
       "gap": 123.0
     },
@@ -130,7 +130,7 @@
       "dose": "12.5mg",
       "pharmacies": 74,
       "lowest": 209.99,
-      "median": 283.24,
+      "median": 279.0,
       "highest": 344.0,
       "gap": 134.01
     },
@@ -140,7 +140,7 @@
       "dose": "15mg",
       "pharmacies": 74,
       "lowest": 224.99,
-      "median": 298.49,
+      "median": 298.98,
       "highest": 359.0,
       "gap": 134.01
     },
@@ -239,10 +239,10 @@
       "product": "Wegovy pill",
       "dose": "1.5mg",
       "pharmacies": 67,
-      "lowest": 59.99,
+      "lowest": 59.0,
       "median": 100.0,
       "highest": 154.0,
-      "gap": 94.01
+      "gap": 95.0
     },
     {
       "treatment": "Wegovy pill",
@@ -270,7 +270,7 @@
       "dose": "25mg",
       "pharmacies": 64,
       "lowest": 136.0,
-      "median": 192.0,
+      "median": 189.5,
       "highest": 269.0,
       "gap": 133.0
     }

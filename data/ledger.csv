@@ -1895,3 +1895,63 @@ detected_at_utc,date_uk,event,treatment,product,dose,pharmacy,gphc_number,old_pr
 2026-12-02T17:32:36Z,2026-12-02,listed,Wegovy injection,Wegovy injection,1mg,Pharmacy + Me,9013270,,75.99,,,ME5OFF
 2026-12-02T17:32:36Z,2026-12-02,listed,Wegovy injection,Wegovy injection,2.4mg,Pharmacy + Me,9013270,,187.99,,,ME5OFF
 2026-12-02T17:32:36Z,2026-12-02,listed,Wegovy injection,Wegovy injection,7.2mg,Pharmacy + Me,9013270,,189.99,,,ME5OFF
+2026-12-03T19:37:27Z,2026-12-03,price_change,Foundayo,Foundayo,0.8mg,Chemist4U,9011784,109.00,67.50,-41.50,-38.1,MZ101
+2026-12-03T19:37:27Z,2026-12-03,price_change,Foundayo,Foundayo,14.5mg,Chemist4U,9011784,189.00,143.10,-45.90,-24.3,MZ101
+2026-12-03T19:37:27Z,2026-12-03,price_change,Foundayo,Foundayo,17.2mg,Chemist4U,9011784,199.00,152.10,-46.90,-23.6,MZ101
+2026-12-03T19:37:27Z,2026-12-03,price_change,Foundayo,Foundayo,2.5mg,Chemist4U,9011784,119.00,84.60,-34.40,-28.9,MZ101
+2026-12-03T19:37:27Z,2026-12-03,price_change,Foundayo,Foundayo,5.5mg,Chemist4U,9011784,139.00,102.60,-36.40,-26.2,MZ101
+2026-12-03T19:37:27Z,2026-12-03,price_change,Foundayo,Foundayo,9mg,Chemist4U,9011784,169.00,125.10,-43.90,-26.0,MZ101
+2026-12-03T19:37:27Z,2026-12-03,price_change,Foundayo,Foundayo,0.8mg,Pharmacy + Me,9013270,96.99,91.99,-5.00,-5.2,ME10OFF
+2026-12-03T19:37:27Z,2026-12-03,price_change,Foundayo,Foundayo,14.5mg,Pharmacy + Me,9013270,183.99,178.99,-5.00,-2.7,ME10OFF
+2026-12-03T19:37:27Z,2026-12-03,price_change,Foundayo,Foundayo,17.2mg,Pharmacy + Me,9013270,205.99,200.99,-5.00,-2.4,ME10OFF
+2026-12-03T19:37:27Z,2026-12-03,price_change,Foundayo,Foundayo,2.5mg,Pharmacy + Me,9013270,117.99,112.99,-5.00,-4.2,ME10OFF
+2026-12-03T19:37:27Z,2026-12-03,price_change,Foundayo,Foundayo,5.5mg,Pharmacy + Me,9013270,139.99,134.99,-5.00,-3.6,ME10OFF
+2026-12-03T19:37:27Z,2026-12-03,price_change,Foundayo,Foundayo,9mg,Pharmacy + Me,9013270,161.99,156.99,-5.00,-3.1,ME10OFF
+2026-12-03T19:37:27Z,2026-12-03,price_change,Mounjaro,Mounjaro,10mg,Chemist4U,9011784,278.00,250.20,-27.80,-10.0,MZ101
+2026-12-03T19:37:27Z,2026-12-03,price_change,Mounjaro,Mounjaro,12.5mg,Chemist4U,9011784,288.00,259.20,-28.80,-10.0,MZ101
+2026-12-03T19:37:27Z,2026-12-03,price_change,Mounjaro,Mounjaro,15mg,Chemist4U,9011784,298.00,268.20,-29.80,-10.0,MZ101
+2026-12-03T19:37:27Z,2026-12-03,price_change,Mounjaro,Mounjaro,2.5mg,Chemist4U,9011784,148.00,133.20,-14.80,-10.0,MZ101
+2026-12-03T19:37:27Z,2026-12-03,price_change,Mounjaro,Mounjaro,5mg,Chemist4U,9011784,188.00,169.20,-18.80,-10.0,MZ101
+2026-12-03T19:37:27Z,2026-12-03,price_change,Mounjaro,Mounjaro,7.5mg,Chemist4U,9011784,248.00,223.20,-24.80,-10.0,MZ101
+2026-12-03T19:37:27Z,2026-12-03,price_change,Mounjaro,Mounjaro,10mg,Pharmacy + Me,9013270,220.99,215.99,-5.00,-2.3,ME10OFF
+2026-12-03T19:37:27Z,2026-12-03,price_change,Mounjaro,Mounjaro,12.5mg,Pharmacy + Me,9013270,240.99,235.99,-5.00,-2.1,ME10OFF
+2026-12-03T19:37:27Z,2026-12-03,price_change,Mounjaro,Mounjaro,15mg,Pharmacy + Me,9013270,259.99,254.99,-5.00,-1.9,ME10OFF
+2026-12-03T19:37:27Z,2026-12-03,price_change,Mounjaro,Mounjaro,2.5mg,Pharmacy + Me,9013270,124.99,119.99,-5.00,-4.0,ME10OFF
+2026-12-03T19:37:27Z,2026-12-03,price_change,Mounjaro,Mounjaro,5mg,Pharmacy + Me,9013270,142.99,137.99,-5.00,-3.5,ME10OFF
+2026-12-03T19:37:27Z,2026-12-03,price_change,Mounjaro,Mounjaro,7.5mg,Pharmacy + Me,9013270,194.99,189.99,-5.00,-2.6,ME10OFF
+2026-12-03T19:37:27Z,2026-12-03,price_change,Mounjaro,Mounjaro,10mg,SheMed,9012578,254.00,279.00,25.00,9.8,
+2026-12-03T19:37:27Z,2026-12-03,price_change,Mounjaro,Mounjaro,12.5mg,SheMed,9012578,294.00,299.00,5.00,1.7,
+2026-12-03T19:37:27Z,2026-12-03,price_change,Mounjaro,Mounjaro,15mg,SheMed,9012578,294.00,319.00,25.00,8.5,
+2026-12-03T19:37:27Z,2026-12-03,price_change,Mounjaro,Mounjaro,2.5mg,SheMed,9012578,154.00,129.00,-25.00,-16.2,
+2026-12-03T19:37:27Z,2026-12-03,price_change,Mounjaro,Mounjaro,5mg,SheMed,9012578,204.00,209.00,5.00,2.5,
+2026-12-03T19:37:27Z,2026-12-03,price_change,Mounjaro,Mounjaro,7.5mg,SheMed,9012578,254.00,249.00,-5.00,-2.0,
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy pill,Wegovy pill,1.5mg,Chemist4U,9011784,99.00,89.10,-9.90,-10.0,MZ101
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy pill,Wegovy pill,25mg,Chemist4U,9011784,199.00,179.10,-19.90,-10.0,MZ101
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy pill,Wegovy pill,4mg,Chemist4U,9011784,99.00,89.10,-9.90,-10.0,MZ101
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy pill,Wegovy pill,9mg,Chemist4U,9011784,119.00,107.10,-11.90,-10.0,MZ101
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy pill,Wegovy pill,1.5mg,Pharmacy + Me,9013270,106.99,101.99,-5.00,-4.7,ME10OFF
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy pill,Wegovy pill,25mg,Pharmacy + Me,9013270,169.99,164.99,-5.00,-2.9,ME10OFF
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy pill,Wegovy pill,4mg,Pharmacy + Me,9013270,108.99,103.99,-5.00,-4.6,ME10OFF
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy pill,Wegovy pill,9mg,Pharmacy + Me,9013270,124.99,119.99,-5.00,-4.0,ME10OFF
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy pill,Wegovy pill,1.5mg,SheMed,9012578,69.00,59.00,-10.00,-14.5,
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy pill,Wegovy pill,25mg,SheMed,9012578,269.00,224.00,-45.00,-16.7,
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy pill,Wegovy pill,4mg,SheMed,9012578,179.00,134.00,-45.00,-25.1,
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy pill,Wegovy pill,9mg,SheMed,9012578,219.00,174.00,-45.00,-20.5,
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy injection,Wegovy injection,0.25mg,Chemist4U,9011784,99.00,89.10,-9.90,-10.0,MZ101
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy injection,Wegovy injection,0.5mg,Chemist4U,9011784,109.00,98.10,-10.90,-10.0,MZ101
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy injection,Wegovy injection,1.7mg,Chemist4U,9011784,169.00,152.10,-16.90,-10.0,MZ101
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy injection,Wegovy injection,1mg,Chemist4U,9011784,119.00,107.10,-11.90,-10.0,MZ101
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy injection,Wegovy injection,2.4mg,Chemist4U,9011784,199.00,179.10,-19.90,-10.0,MZ101
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy injection,Wegovy injection,7.2mg,Chemist4U,9011784,279.00,251.10,-27.90,-10.0,MZ101
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy injection,Wegovy injection,0.25mg,Pharmacy + Me,9013270,75.99,70.99,-5.00,-6.6,ME10OFF
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy injection,Wegovy injection,0.5mg,Pharmacy + Me,9013270,75.99,70.99,-5.00,-6.6,ME10OFF
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy injection,Wegovy injection,1.7mg,Pharmacy + Me,9013270,131.99,126.99,-5.00,-3.8,ME10OFF
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy injection,Wegovy injection,1mg,Pharmacy + Me,9013270,75.99,70.99,-5.00,-6.6,ME10OFF
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy injection,Wegovy injection,2.4mg,Pharmacy + Me,9013270,187.99,182.99,-5.00,-2.7,ME10OFF
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy injection,Wegovy injection,7.2mg,Pharmacy + Me,9013270,189.99,184.99,-5.00,-2.6,ME10OFF
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy injection,Wegovy injection,0.25mg,SheMed,9012578,79.00,49.00,-30.00,-38.0,
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy injection,Wegovy injection,0.5mg,SheMed,9012578,139.00,124.00,-15.00,-10.8,
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy injection,Wegovy injection,1.7mg,SheMed,9012578,159.00,174.00,15.00,9.4,
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy injection,Wegovy injection,1mg,SheMed,9012578,139.00,134.00,-5.00,-3.6,
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy injection,Wegovy injection,2.4mg,SheMed,9012578,159.00,194.00,35.00,22.0,
+2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy injection,Wegovy injection,7.2mg,SheMed,9012578,239.00,274.00,35.00,14.6,
