@@ -5,7 +5,7 @@
   "tracking_since": "2026-10-04",
   "pharmacies_tracked": 79,
   "listings": 1544,
-  "price_changes_recorded": 426,
+  "price_changes_recorded": 429,
   "biggest_gap": {
     "treatment": "Wegovy injection",
     "product": "Wegovy injection",
@@ -180,7 +180,7 @@
       "dose": "0.25mg",
       "pharmacies": 76,
       "lowest": 44.0,
-      "median": 99.25,
+      "median": 99.0,
       "highest": 169.95,
       "gap": 125.95
     },
@@ -190,7 +190,7 @@
       "dose": "0.5mg",
       "pharmacies": 76,
       "lowest": 61.0,
-      "median": 119.0,
+      "median": 117.0,
       "highest": 169.95,
       "gap": 108.95
     },
@@ -200,7 +200,7 @@
       "dose": "1mg",
       "pharmacies": 76,
       "lowest": 65.0,
-      "median": 129.47,
+      "median": 129.0,
       "highest": 189.0,
       "gap": 124.0
     },

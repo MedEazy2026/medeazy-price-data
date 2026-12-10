@@ -1993,3 +1993,6 @@ detected_at_utc,date_uk,event,treatment,product,dose,pharmacy,gphc_number,old_pr
 2026-12-10T05:46:42Z,2026-12-10,listed,Wegovy injection,Wegovy injection,1mg,Medetone UK,9011933,,108.58,,,MEDZ5
 2026-12-10T05:46:42Z,2026-12-10,listed,Wegovy injection,Wegovy injection,2.4mg,Medetone UK,9011933,,188.09,,,MEDZ5
 2026-12-10T05:46:42Z,2026-12-10,listed,Wegovy injection,Wegovy injection,7.2mg,Medetone UK,9011933,,213.74,,,MEDZ5
+2026-12-10T05:46:42Z,2026-12-10,price_change,Wegovy injection,Wegovy injection,0.25mg,E-Surgery,9012167,117.64,59.99,-57.65,-49.0,WINTER40
+2026-12-10T05:46:42Z,2026-12-10,price_change,Wegovy injection,Wegovy injection,0.5mg,E-Surgery,9012167,141.12,79.95,-61.17,-43.3,WINTER40
+2026-12-10T05:46:42Z,2026-12-10,price_change,Wegovy injection,Wegovy injection,1mg,E-Surgery,9012167,158.76,94.95,-63.81,-40.2,WINTER40
