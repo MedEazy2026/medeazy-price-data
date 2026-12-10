@@ -1955,3 +1955,41 @@ detected_at_utc,date_uk,event,treatment,product,dose,pharmacy,gphc_number,old_pr
 2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy injection,Wegovy injection,1mg,SheMed,9012578,139.00,134.00,-5.00,-3.6,
 2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy injection,Wegovy injection,2.4mg,SheMed,9012578,159.00,194.00,35.00,22.0,
 2026-12-03T19:37:27Z,2026-12-03,price_change,Wegovy injection,Wegovy injection,7.2mg,SheMed,9012578,239.00,274.00,35.00,14.6,
+2026-12-10T05:46:42Z,2026-12-10,listed,Foundayo,Foundayo,0.8mg,E-Surgery,9012167,,69.95,,,WINTER40
+2026-12-10T05:46:42Z,2026-12-10,listed,Foundayo,Foundayo,14.5mg,E-Surgery,9012167,,139.95,,,WINTER40
+2026-12-10T05:46:42Z,2026-12-10,listed,Foundayo,Foundayo,17.2mg,E-Surgery,9012167,,159.95,,,WINTER40
+2026-12-10T05:46:42Z,2026-12-10,listed,Foundayo,Foundayo,2.5mg,E-Surgery,9012167,,79.95,,,WINTER40
+2026-12-10T05:46:42Z,2026-12-10,listed,Foundayo,Foundayo,5.5mg,E-Surgery,9012167,,99.95,,,WINTER40
+2026-12-10T05:46:42Z,2026-12-10,listed,Foundayo,Foundayo,9mg,E-Surgery,9012167,,119.95,,,WINTER40
+2026-12-10T05:46:42Z,2026-12-10,listed,Foundayo,Foundayo,0.8mg,Medetone UK,9011933,,106.01,,,MEDZ5
+2026-12-10T05:46:42Z,2026-12-10,listed,Foundayo,Foundayo,14.5mg,Medetone UK,9011933,,147.05,,,MEDZ5
+2026-12-10T05:46:42Z,2026-12-10,listed,Foundayo,Foundayo,17.2mg,Medetone UK,9011933,,147.05,,,MEDZ5
+2026-12-10T05:46:42Z,2026-12-10,listed,Foundayo,Foundayo,2.5mg,Medetone UK,9011933,,106.01,,,MEDZ5
+2026-12-10T05:46:42Z,2026-12-10,listed,Foundayo,Foundayo,5.5mg,Medetone UK,9011933,,106.01,,,MEDZ5
+2026-12-10T05:46:42Z,2026-12-10,listed,Foundayo,Foundayo,9mg,Medetone UK,9011933,,122.26,,,MEDZ5
+2026-12-10T05:46:42Z,2026-12-10,price_change,Mounjaro,Mounjaro,12.5mg,E-Surgery,9012167,249.95,249.96,0.01,0.0,WINTER40
+2026-12-10T05:46:42Z,2026-12-10,price_change,Mounjaro,Mounjaro,15mg,E-Surgery,9012167,265.95,265.96,0.01,0.0,WINTER40
+2026-12-10T05:46:42Z,2026-12-10,price_change,Mounjaro,Mounjaro,2.5mg,E-Surgery,9012167,119.95,109.95,-10.00,-8.3,WINTER40
+2026-12-10T05:46:42Z,2026-12-10,listed,Mounjaro,Mounjaro,10mg,Medetone UK,9011933,,223.15,,,MEDZ5
+2026-12-10T05:46:42Z,2026-12-10,listed,Mounjaro,Mounjaro,12.5mg,Medetone UK,9011933,,235.97,,,MEDZ5
+2026-12-10T05:46:42Z,2026-12-10,listed,Mounjaro,Mounjaro,15mg,Medetone UK,9011933,,252.22,,,MEDZ5
+2026-12-10T05:46:42Z,2026-12-10,listed,Mounjaro,Mounjaro,2.5mg,Medetone UK,9011933,,128.24,,,MEDZ5
+2026-12-10T05:46:42Z,2026-12-10,listed,Mounjaro,Mounjaro,5mg,Medetone UK,9011933,,158.17,,,MEDZ5
+2026-12-10T05:46:42Z,2026-12-10,listed,Mounjaro,Mounjaro,7.5mg,Medetone UK,9011933,,203.48,,,MEDZ5
+2026-12-10T05:46:42Z,2026-12-10,price_change,Wegovy pill,Wegovy pill,1.5mg,E-Surgery,9012167,119.95,79.95,-40.00,-33.3,WINTER40
+2026-12-10T05:46:42Z,2026-12-10,price_change,Wegovy pill,Wegovy pill,25mg,E-Surgery,9012167,199.95,159.95,-40.00,-20.0,WINTER40
+2026-12-10T05:46:42Z,2026-12-10,price_change,Wegovy pill,Wegovy pill,4mg,E-Surgery,9012167,149.95,109.95,-40.00,-26.7,WINTER40
+2026-12-10T05:46:42Z,2026-12-10,price_change,Wegovy pill,Wegovy pill,9mg,E-Surgery,9012167,159.95,119.95,-40.00,-25.0,WINTER40
+2026-12-10T05:46:42Z,2026-12-10,listed,Wegovy pill,Wegovy pill,1.5mg,Medetone UK,9011933,,116.27,,,MEDZ5
+2026-12-10T05:46:42Z,2026-12-10,listed,Wegovy pill,Wegovy pill,25mg,Medetone UK,9011933,,166.72,,,MEDZ5
+2026-12-10T05:46:42Z,2026-12-10,listed,Wegovy pill,Wegovy pill,4mg,Medetone UK,9011933,,116.27,,,MEDZ5
+2026-12-10T05:46:42Z,2026-12-10,listed,Wegovy pill,Wegovy pill,9mg,Medetone UK,9011933,,128.24,,,MEDZ5
+2026-12-10T05:46:42Z,2026-12-10,price_change,Wegovy injection,Wegovy injection,1.7mg,E-Surgery,9012167,199.94,129.95,-69.99,-35.0,WINTER40
+2026-12-10T05:46:42Z,2026-12-10,price_change,Wegovy injection,Wegovy injection,2.4mg,E-Surgery,9012167,235.24,159.95,-75.29,-32.0,WINTER40
+2026-12-10T05:46:42Z,2026-12-10,listed,Wegovy injection,Wegovy injection,7.2mg,E-Surgery,9012167,,189.95,,,WINTER40
+2026-12-10T05:46:42Z,2026-12-10,listed,Wegovy injection,Wegovy injection,0.25mg,Medetone UK,9011933,,102.59,,,MEDZ5
+2026-12-10T05:46:42Z,2026-12-10,listed,Wegovy injection,Wegovy injection,0.5mg,Medetone UK,9011933,,102.59,,,MEDZ5
+2026-12-10T05:46:42Z,2026-12-10,listed,Wegovy injection,Wegovy injection,1.7mg,Medetone UK,9011933,,145.34,,,MEDZ5
+2026-12-10T05:46:42Z,2026-12-10,listed,Wegovy injection,Wegovy injection,1mg,Medetone UK,9011933,,108.58,,,MEDZ5
+2026-12-10T05:46:42Z,2026-12-10,listed,Wegovy injection,Wegovy injection,2.4mg,Medetone UK,9011933,,188.09,,,MEDZ5
+2026-12-10T05:46:42Z,2026-12-10,listed,Wegovy injection,Wegovy injection,7.2mg,Medetone UK,9011933,,213.74,,,MEDZ5

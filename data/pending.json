@@ -1,1 +1,14 @@
-{}
+{
+ "wegovy|E-Surgery|0_25mg": {
+  "first_seen": "2026-12-10T05:46:42+00:00",
+  "price": 59.99
+ },
+ "wegovy|E-Surgery|0_5mg": {
+  "first_seen": "2026-12-10T05:46:42+00:00",
+  "price": 79.95
+ },
+ "wegovy|E-Surgery|1mg": {
+  "first_seen": "2026-12-10T05:46:42+00:00",
+  "price": 94.95
+ }
+}
