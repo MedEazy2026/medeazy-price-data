@@ -49,28 +49,28 @@ month,complete_month,treatment,product,dose,pharmacies_listed,lowest_price_gbp,m
 2026-11,yes,Wegovy pill,Wegovy pill,4mg,65,76.00,119.00,185.00,109.00,118.60,30
 2026-11,yes,Wegovy pill,Wegovy pill,9mg,64,91.00,139.99,219.00,128.00,139.99,30
 2026-11,yes,Wegovy pill,Wegovy pill,25mg,62,139.00,194.97,269.00,130.00,194.77,30
-2026-12,no,Foundayo,Foundayo,0.8mg,52,59.99,99.00,138.99,79.00,99.00,11
-2026-12,no,Foundayo,Foundayo,2.5mg,52,64.00,115.00,159.00,95.00,115.63,11
-2026-12,no,Foundayo,Foundayo,5.5mg,52,64.00,126.00,179.00,115.00,127.40,11
-2026-12,no,Foundayo,Foundayo,9mg,52,83.00,145.00,199.00,116.00,146.13,11
-2026-12,no,Foundayo,Foundayo,14.5mg,52,111.00,168.49,229.00,118.00,169.04,11
-2026-12,no,Foundayo,Foundayo,17.2mg,52,111.00,179.00,229.00,118.00,182.64,11
-2026-12,no,Mounjaro,Mounjaro,2.5mg,75,99.00,144.99,214.00,115.00,145.45,11
-2026-12,no,Mounjaro,Mounjaro,5mg,75,118.00,173.99,244.00,126.00,178.54,11
-2026-12,no,Mounjaro,Mounjaro,7.5mg,75,171.00,229.00,294.00,123.00,236.09,11
-2026-12,no,Mounjaro,Mounjaro,10mg,75,196.00,259.00,324.00,128.00,259.45,11
-2026-12,no,Mounjaro,Mounjaro,12.5mg,75,209.99,274.99,344.00,134.01,279.84,11
-2026-12,no,Mounjaro,Mounjaro,15mg,75,224.99,289.99,359.00,134.01,298.12,11
-2026-12,no,Orlistat,Alli,60mg,17,29.99,44.99,99.00,69.01,44.99,11
-2026-12,no,Orlistat,Orlistat,120mg,32,25.99,36.99,89.00,63.01,36.99,11
-2026-12,no,Orlistat,Xenical,120mg,27,36.99,49.99,68.99,32.00,49.99,11
-2026-12,no,Wegovy injection,Wegovy injection,0.25mg,76,44.00,99.00,169.95,125.95,99.04,11
-2026-12,no,Wegovy injection,Wegovy injection,0.5mg,76,61.00,118.98,169.95,108.95,118.82,11
-2026-12,no,Wegovy injection,Wegovy injection,1mg,76,65.00,128.50,189.00,124.00,129.73,11
-2026-12,no,Wegovy injection,Wegovy injection,1.7mg,76,83.00,169.00,249.95,166.95,169.00,11
-2026-12,no,Wegovy injection,Wegovy injection,2.4mg,76,101.00,199.00,339.95,238.95,199.00,11
-2026-12,no,Wegovy injection,Wegovy injection,7.2mg,60,138.00,250.55,599.00,461.00,257.86,11
-2026-12,no,Wegovy pill,Wegovy pill,1.5mg,68,59.00,100.00,154.00,95.00,100.23,11
-2026-12,no,Wegovy pill,Wegovy pill,4mg,68,76.00,117.99,185.00,109.00,118.08,11
-2026-12,no,Wegovy pill,Wegovy pill,9mg,67,91.00,139.00,219.00,128.00,139.45,11
-2026-12,no,Wegovy pill,Wegovy pill,25mg,65,136.00,189.00,269.00,133.00,190.13,11
+2026-12,no,Foundayo,Foundayo,0.8mg,52,59.99,99.00,138.99,79.00,99.00,12
+2026-12,no,Foundayo,Foundayo,2.5mg,52,64.00,115.00,159.00,95.00,115.57,12
+2026-12,no,Foundayo,Foundayo,5.5mg,52,64.00,126.00,179.00,115.00,127.28,12
+2026-12,no,Foundayo,Foundayo,9mg,52,83.00,145.00,199.00,116.00,146.04,12
+2026-12,no,Foundayo,Foundayo,14.5mg,52,111.00,168.49,229.00,118.00,169.00,12
+2026-12,no,Foundayo,Foundayo,17.2mg,52,111.00,179.00,229.00,118.00,182.33,12
+2026-12,no,Mounjaro,Mounjaro,2.5mg,75,99.00,144.99,214.00,115.00,145.41,12
+2026-12,no,Mounjaro,Mounjaro,5mg,75,118.00,173.99,244.00,126.00,178.16,12
+2026-12,no,Mounjaro,Mounjaro,7.5mg,75,171.00,229.00,294.00,123.00,235.50,12
+2026-12,no,Mounjaro,Mounjaro,10mg,75,196.00,259.00,324.00,128.00,259.41,12
+2026-12,no,Mounjaro,Mounjaro,12.5mg,75,209.99,274.99,344.00,134.01,279.43,12
+2026-12,no,Mounjaro,Mounjaro,15mg,75,224.99,289.99,359.00,134.01,297.44,12
+2026-12,no,Orlistat,Alli,60mg,17,29.99,44.99,99.00,69.01,44.99,12
+2026-12,no,Orlistat,Orlistat,120mg,32,25.99,36.99,89.00,63.01,36.99,12
+2026-12,no,Orlistat,Xenical,120mg,27,36.99,49.99,68.99,32.00,49.99,12
+2026-12,no,Wegovy injection,Wegovy injection,0.25mg,76,44.00,99.00,169.95,125.95,99.04,12
+2026-12,no,Wegovy injection,Wegovy injection,0.5mg,76,61.00,118.98,169.95,108.95,118.83,12
+2026-12,no,Wegovy injection,Wegovy injection,1mg,76,65.00,128.50,189.00,124.00,129.63,12
+2026-12,no,Wegovy injection,Wegovy injection,1.7mg,76,83.00,169.00,249.95,166.95,169.00,12
+2026-12,no,Wegovy injection,Wegovy injection,2.4mg,76,101.00,199.00,339.95,238.95,199.00,12
+2026-12,no,Wegovy injection,Wegovy injection,7.2mg,60,138.00,250.55,599.00,461.00,257.25,12
+2026-12,no,Wegovy pill,Wegovy pill,1.5mg,68,59.00,100.00,154.00,95.00,100.21,12
+2026-12,no,Wegovy pill,Wegovy pill,4mg,68,76.00,117.99,185.00,109.00,118.07,12
+2026-12,no,Wegovy pill,Wegovy pill,9mg,67,91.00,139.00,219.00,128.00,139.41,12
+2026-12,no,Wegovy pill,Wegovy pill,25mg,65,136.00,189.00,269.00,133.00,190.03,12
