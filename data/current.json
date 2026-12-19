@@ -788,7 +788,7 @@
   "gphc_number": "9012581",
   "pharmacy": "Cuva Health",
   "pharmacy_website": "cuvahealth.co.uk",
-  "price_gbp": 94.99,
+  "price_gbp": 99.0,
   "product": "Foundayo",
   "treatment": "Foundayo"
  },
@@ -801,7 +801,7 @@
   "gphc_number": "9012581",
   "pharmacy": "Cuva Health",
   "pharmacy_website": "cuvahealth.co.uk",
-  "price_gbp": 143.99,
+  "price_gbp": 148.0,
   "product": "Foundayo",
   "treatment": "Foundayo"
  },
@@ -814,7 +814,7 @@
   "gphc_number": "9012581",
   "pharmacy": "Cuva Health",
   "pharmacy_website": "cuvahealth.co.uk",
-  "price_gbp": 143.99,
+  "price_gbp": 148.0,
   "product": "Foundayo",
   "treatment": "Foundayo"
  },
@@ -827,7 +827,7 @@
   "gphc_number": "9012581",
   "pharmacy": "Cuva Health",
   "pharmacy_website": "cuvahealth.co.uk",
-  "price_gbp": 94.99,
+  "price_gbp": 99.0,
   "product": "Foundayo",
   "treatment": "Foundayo"
  },
@@ -840,7 +840,7 @@
   "gphc_number": "9012581",
   "pharmacy": "Cuva Health",
   "pharmacy_website": "cuvahealth.co.uk",
-  "price_gbp": 94.99,
+  "price_gbp": 99.0,
   "product": "Foundayo",
   "treatment": "Foundayo"
  },
@@ -853,7 +853,7 @@
   "gphc_number": "9012581",
   "pharmacy": "Cuva Health",
   "pharmacy_website": "cuvahealth.co.uk",
-  "price_gbp": 94.99,
+  "price_gbp": 118.0,
   "product": "Foundayo",
   "treatment": "Foundayo"
  },
@@ -7613,7 +7613,7 @@
   "gphc_number": "9012778",
   "pharmacy": "Pharmacy Planet",
   "pharmacy_website": "pharmacyplanet.com",
-  "price_gbp": 128.0,
+  "price_gbp": 99.0,
   "product": "Mounjaro",
   "treatment": "Mounjaro"
  },
@@ -8601,7 +8601,7 @@
   "gphc_number": "9012578",
   "pharmacy": "SheMed",
   "pharmacy_website": "shemed.co.uk",
-  "price_gbp": 299.0,
+  "price_gbp": 319.0,
   "product": "Mounjaro",
   "treatment": "Mounjaro"
  },
@@ -8640,7 +8640,7 @@
   "gphc_number": "9012578",
   "pharmacy": "SheMed",
   "pharmacy_website": "shemed.co.uk",
-  "price_gbp": 209.0,
+  "price_gbp": 229.0,
   "product": "Mounjaro",
   "treatment": "Mounjaro"
  },
@@ -8653,7 +8653,7 @@
   "gphc_number": "9012578",
   "pharmacy": "SheMed",
   "pharmacy_website": "shemed.co.uk",
-  "price_gbp": 249.0,
+  "price_gbp": 279.0,
   "product": "Mounjaro",
   "treatment": "Mounjaro"
  },
@@ -12202,7 +12202,7 @@
   "gphc_number": "9012633",
   "pharmacy": "Medexpress",
   "pharmacy_website": "medexpress.co.uk",
-  "price_gbp": 59.99,
+  "price_gbp": 69.99,
   "product": "Wegovy pill",
   "treatment": "Wegovy pill"
  },
@@ -12228,7 +12228,7 @@
   "gphc_number": "9012633",
   "pharmacy": "Medexpress",
   "pharmacy_website": "medexpress.co.uk",
-  "price_gbp": 119.0,
+  "price_gbp": 124.0,
   "product": "Wegovy pill",
   "treatment": "Wegovy pill"
  },
@@ -12358,7 +12358,7 @@
   "gphc_number": "9011921",
   "pharmacy": "Medino",
   "pharmacy_website": "medino.com",
-  "price_gbp": 109.99,
+  "price_gbp": 99.99,
   "product": "Wegovy pill",
   "treatment": "Wegovy pill"
  },
@@ -12982,7 +12982,7 @@
   "gphc_number": "9010146",
   "pharmacy": "Pharmacy2U",
   "pharmacy_website": "pharmacy2u.co.uk",
-  "price_gbp": 109.99,
+  "price_gbp": 99.99,
   "product": "Wegovy pill",
   "treatment": "Wegovy pill"
  },
@@ -13268,7 +13268,7 @@
   "gphc_number": "1107567",
   "pharmacy": "Private Doc",
   "pharmacy_website": "privatedoc.com",
-  "price_gbp": 127.0,
+  "price_gbp": 97.0,
   "product": "Wegovy pill",
   "treatment": "Wegovy pill"
  },
@@ -13541,7 +13541,7 @@
   "gphc_number": "9012578",
   "pharmacy": "SheMed",
   "pharmacy_website": "shemed.co.uk",
-  "price_gbp": 224.0,
+  "price_gbp": 269.0,
   "product": "Wegovy pill",
   "treatment": "Wegovy pill"
  },
@@ -13554,7 +13554,7 @@
   "gphc_number": "9012578",
   "pharmacy": "SheMed",
   "pharmacy_website": "shemed.co.uk",
-  "price_gbp": 134.0,
+  "price_gbp": 179.0,
   "product": "Wegovy pill",
   "treatment": "Wegovy pill"
  },
@@ -13567,7 +13567,7 @@
   "gphc_number": "9012578",
   "pharmacy": "SheMed",
   "pharmacy_website": "shemed.co.uk",
-  "price_gbp": 174.0,
+  "price_gbp": 219.0,
   "product": "Wegovy pill",
   "treatment": "Wegovy pill"
  },
@@ -16622,7 +16622,7 @@
   "gphc_number": "9012633",
   "pharmacy": "Medexpress",
   "pharmacy_website": "medexpress.co.uk",
-  "price_gbp": 69.99,
+  "price_gbp": 59.99,
   "product": "Wegovy injection",
   "treatment": "Wegovy injection"
  },
@@ -19235,7 +19235,7 @@
   "gphc_number": "9012915",
   "pharmacy": "The Family Chemist",
   "pharmacy_website": "thefamilychemist.co.uk",
-  "price_gbp": 149.99,
+  "price_gbp": 169.99,
   "product": "Wegovy injection",
   "treatment": "Wegovy injection"
  },
@@ -19261,7 +19261,7 @@
   "gphc_number": "9012915",
   "pharmacy": "The Family Chemist",
   "pharmacy_website": "thefamilychemist.co.uk",
-  "price_gbp": 174.99,
+  "price_gbp": 199.99,
   "product": "Wegovy injection",
   "treatment": "Wegovy injection"
  },
@@ -19274,7 +19274,7 @@
   "gphc_number": "9012915",
   "pharmacy": "The Family Chemist",
   "pharmacy_website": "thefamilychemist.co.uk",
-  "price_gbp": 220.0,
+  "price_gbp": 269.99,
   "product": "Wegovy injection",
   "treatment": "Wegovy injection"
  },
@@ -19287,7 +19287,7 @@
   "gphc_number": "9012559",
   "pharmacy": "The Independent Pharmacy",
   "pharmacy_website": "theindependentpharmacy.co.uk",
-  "price_gbp": 99.79,
+  "price_gbp": 114.99,
   "product": "Wegovy injection",
   "treatment": "Wegovy injection"
  },
