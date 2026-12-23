@@ -5,7 +5,7 @@
   "tracking_since": "2026-10-04",
   "pharmacies_tracked": 79,
   "listings": 1546,
-  "price_changes_recorded": 557,
+  "price_changes_recorded": 569,
   "biggest_gap": {
     "treatment": "Wegovy injection",
     "product": "Wegovy injection",
@@ -18,7 +18,7 @@
   },
   "lowest_by_treatment": {
     "Foundayo": 59.99,
-    "Mounjaro": 99.0,
+    "Mounjaro": 89.0,
     "Orlistat": 25.99,
     "Wegovy injection": 44.0,
     "Wegovy pill": 59.0
@@ -89,10 +89,10 @@
       "product": "Mounjaro",
       "dose": "2.5mg",
       "pharmacies": 75,
-      "lowest": 99.0,
+      "lowest": 89.0,
       "median": 144.99,
       "highest": 214.0,
-      "gap": 115.0
+      "gap": 125.0
     },
     {
       "treatment": "Mounjaro",
@@ -109,40 +109,40 @@
       "product": "Mounjaro",
       "dose": "7.5mg",
       "pharmacies": 75,
-      "lowest": 171.0,
+      "lowest": 168.0,
       "median": 229.0,
       "highest": 294.0,
-      "gap": 123.0
+      "gap": 126.0
     },
     {
       "treatment": "Mounjaro",
       "product": "Mounjaro",
       "dose": "10mg",
       "pharmacies": 75,
-      "lowest": 196.0,
+      "lowest": 188.0,
       "median": 259.0,
       "highest": 324.0,
-      "gap": 128.0
+      "gap": 136.0
     },
     {
       "treatment": "Mounjaro",
       "product": "Mounjaro",
       "dose": "12.5mg",
       "pharmacies": 75,
-      "lowest": 209.99,
+      "lowest": 202.0,
       "median": 274.99,
       "highest": 344.0,
-      "gap": 134.01
+      "gap": 142.0
     },
     {
       "treatment": "Mounjaro",
       "product": "Mounjaro",
       "dose": "15mg",
       "pharmacies": 75,
-      "lowest": 224.99,
+      "lowest": 219.0,
       "median": 289.99,
       "highest": 359.0,
-      "gap": 134.01
+      "gap": 140.0
     },
     {
       "treatment": "Orlistat",

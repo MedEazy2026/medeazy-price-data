@@ -2126,3 +2126,15 @@ detected_at_utc,date_uk,event,treatment,product,dose,pharmacy,gphc_number,old_pr
 2026-12-19T00:40:18Z,2026-12-19,price_change,Wegovy injection,Wegovy injection,2.4mg,The Family Chemist,9012915,174.99,199.99,25.00,14.3,
 2026-12-19T00:40:18Z,2026-12-19,price_change,Wegovy injection,Wegovy injection,7.2mg,The Family Chemist,9012915,220.00,269.99,49.99,22.7,
 2026-12-19T00:40:18Z,2026-12-19,price_change,Wegovy injection,Wegovy injection,0.25mg,The Independent Pharmacy,9012559,99.79,114.99,15.20,15.2,
+2026-12-23T17:56:31Z,2026-12-23,price_change,Mounjaro,Mounjaro,10mg,Medicine Market place,1116946,198.00,188.00,-10.00,-5.1,NEW10
+2026-12-23T17:56:31Z,2026-12-23,price_change,Mounjaro,Mounjaro,12.5mg,Medicine Market place,1116946,212.00,202.00,-10.00,-4.7,NEW10
+2026-12-23T17:56:31Z,2026-12-23,price_change,Mounjaro,Mounjaro,15mg,Medicine Market place,1116946,229.00,219.00,-10.00,-4.4,NEW10
+2026-12-23T17:56:31Z,2026-12-23,price_change,Mounjaro,Mounjaro,2.5mg,Medicine Market place,1116946,99.00,89.00,-10.00,-10.1,NEW10
+2026-12-23T17:56:31Z,2026-12-23,price_change,Mounjaro,Mounjaro,5mg,Medicine Market place,1116946,154.00,144.00,-10.00,-6.5,NEW10
+2026-12-23T17:56:31Z,2026-12-23,price_change,Mounjaro,Mounjaro,7.5mg,Medicine Market place,1116946,178.00,168.00,-10.00,-5.6,NEW10
+2026-12-23T17:56:31Z,2026-12-23,price_change,Wegovy injection,Wegovy injection,0.25mg,Medicine Market place,1116946,92.00,67.00,-25.00,-27.2,WEG25
+2026-12-23T17:56:31Z,2026-12-23,price_change,Wegovy injection,Wegovy injection,0.5mg,Medicine Market place,1116946,92.00,67.00,-25.00,-27.2,WEG25
+2026-12-23T17:56:31Z,2026-12-23,price_change,Wegovy injection,Wegovy injection,1.7mg,Medicine Market place,1116946,117.00,92.00,-25.00,-21.4,WEG25
+2026-12-23T17:56:31Z,2026-12-23,price_change,Wegovy injection,Wegovy injection,1mg,Medicine Market place,1116946,92.00,67.00,-25.00,-27.2,WEG25
+2026-12-23T17:56:31Z,2026-12-23,price_change,Wegovy injection,Wegovy injection,2.4mg,Medicine Market place,1116946,135.00,110.00,-25.00,-18.5,WEG25
+2026-12-23T17:56:31Z,2026-12-23,price_change,Wegovy injection,Wegovy injection,7.2mg,Medicine Market place,1116946,202.00,177.00,-25.00,-12.4,WEG25
