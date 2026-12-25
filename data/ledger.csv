@@ -2138,3 +2138,9 @@ detected_at_utc,date_uk,event,treatment,product,dose,pharmacy,gphc_number,old_pr
 2026-12-23T17:56:31Z,2026-12-23,price_change,Wegovy injection,Wegovy injection,1mg,Medicine Market place,1116946,92.00,67.00,-25.00,-27.2,WEG25
 2026-12-23T17:56:31Z,2026-12-23,price_change,Wegovy injection,Wegovy injection,2.4mg,Medicine Market place,1116946,135.00,110.00,-25.00,-18.5,WEG25
 2026-12-23T17:56:31Z,2026-12-23,price_change,Wegovy injection,Wegovy injection,7.2mg,Medicine Market place,1116946,202.00,177.00,-25.00,-12.4,WEG25
+2026-12-25T06:20:52Z,2026-12-25,price_change,Mounjaro,Mounjaro,10mg,Medicine Market place,1116946,188.00,183.00,-5.00,-2.7,NEW15
+2026-12-25T06:20:52Z,2026-12-25,price_change,Mounjaro,Mounjaro,12.5mg,Medicine Market place,1116946,202.00,197.00,-5.00,-2.5,NEW15
+2026-12-25T06:20:52Z,2026-12-25,price_change,Mounjaro,Mounjaro,15mg,Medicine Market place,1116946,219.00,214.00,-5.00,-2.3,NEW15
+2026-12-25T06:20:52Z,2026-12-25,price_change,Mounjaro,Mounjaro,2.5mg,Medicine Market place,1116946,89.00,84.00,-5.00,-5.6,NEW15
+2026-12-25T06:20:52Z,2026-12-25,price_change,Mounjaro,Mounjaro,5mg,Medicine Market place,1116946,144.00,139.00,-5.00,-3.5,NEW15
+2026-12-25T06:20:52Z,2026-12-25,price_change,Mounjaro,Mounjaro,7.5mg,Medicine Market place,1116946,168.00,163.00,-5.00,-3.0,NEW15
