@@ -3141,7 +3141,7 @@
   "gphc_number": "9011287",
   "pharmacy": "Simple Online Pharmacy",
   "pharmacy_website": "simpleonlinepharmacy.co.uk",
-  "price_gbp": 189.0,
+  "price_gbp": 184.0,
   "product": "Foundayo",
   "treatment": "Foundayo"
  },
@@ -3154,7 +3154,7 @@
   "gphc_number": "9011287",
   "pharmacy": "Simple Online Pharmacy",
   "pharmacy_website": "simpleonlinepharmacy.co.uk",
-  "price_gbp": 199.0,
+  "price_gbp": 194.0,
   "product": "Foundayo",
   "treatment": "Foundayo"
  },
@@ -3167,7 +3167,7 @@
   "gphc_number": "9011287",
   "pharmacy": "Simple Online Pharmacy",
   "pharmacy_website": "simpleonlinepharmacy.co.uk",
-  "price_gbp": 119.0,
+  "price_gbp": 114.0,
   "product": "Foundayo",
   "treatment": "Foundayo"
  },
@@ -3180,7 +3180,7 @@
   "gphc_number": "9011287",
   "pharmacy": "Simple Online Pharmacy",
   "pharmacy_website": "simpleonlinepharmacy.co.uk",
-  "price_gbp": 139.0,
+  "price_gbp": 134.0,
   "product": "Foundayo",
   "treatment": "Foundayo"
  },
@@ -3193,7 +3193,7 @@
   "gphc_number": "9011287",
   "pharmacy": "Simple Online Pharmacy",
   "pharmacy_website": "simpleonlinepharmacy.co.uk",
-  "price_gbp": 169.0,
+  "price_gbp": 164.0,
   "product": "Foundayo",
   "treatment": "Foundayo"
  },
@@ -3908,7 +3908,7 @@
   "gphc_number": "9012029",
   "pharmacy": "Yourpharmacy",
   "pharmacy_website": "yourpharmacy.uk",
-  "price_gbp": 110.0,
+  "price_gbp": 114.0,
   "product": "Foundayo",
   "treatment": "Foundayo"
  },
@@ -4025,7 +4025,7 @@
   "gphc_number": "9012701",
   "pharmacy": "Zava",
   "pharmacy_website": "zavamed.com",
-  "price_gbp": 117.99,
+  "price_gbp": 108.99,
   "product": "Foundayo",
   "treatment": "Foundayo"
  },
@@ -9979,7 +9979,7 @@
   "gphc_number": "1030075",
   "pharmacy": "Boots Online Doctor",
   "pharmacy_website": "onlinedoctor.boots.com",
-  "price_gbp": 50.0,
+  "price_gbp": 45.0,
   "product": "Orlistat",
   "treatment": "Orlistat"
  },
@@ -9992,7 +9992,7 @@
   "gphc_number": "1030075",
   "pharmacy": "Boots Online Doctor",
   "pharmacy_website": "onlinedoctor.boots.com",
-  "price_gbp": 58.0,
+  "price_gbp": 52.2,
   "product": "Xenical",
   "treatment": "Orlistat"
  },
@@ -10408,7 +10408,7 @@
   "gphc_number": "1116946",
   "pharmacy": "Medicine Market place",
   "pharmacy_website": "medicinemarketplace.com",
-  "price_gbp": 33.9,
+  "price_gbp": 36.99,
   "product": "Orlistat",
   "treatment": "Orlistat"
  },
@@ -10421,7 +10421,7 @@
   "gphc_number": "1116946",
   "pharmacy": "Medicine Market place",
   "pharmacy_website": "medicinemarketplace.com",
-  "price_gbp": 39.69,
+  "price_gbp": 42.99,
   "product": "Xenical",
   "treatment": "Orlistat"
  },
@@ -11942,7 +11942,7 @@
   "gphc_number": "9011437",
   "pharmacy": "Lloyds Pharmacy",
   "pharmacy_website": "onlinedoctor.lloydspharmacy.com",
-  "price_gbp": 99.99,
+  "price_gbp": 94.99,
   "product": "Wegovy pill",
   "treatment": "Wegovy pill"
  },
@@ -11968,7 +11968,7 @@
   "gphc_number": "9011437",
   "pharmacy": "Lloyds Pharmacy",
   "pharmacy_website": "onlinedoctor.lloydspharmacy.com",
-  "price_gbp": 119.99,
+  "price_gbp": 114.99,
   "product": "Wegovy pill",
   "treatment": "Wegovy pill"
  },
@@ -12982,7 +12982,7 @@
   "gphc_number": "9010146",
   "pharmacy": "Pharmacy2U",
   "pharmacy_website": "pharmacy2u.co.uk",
-  "price_gbp": 99.99,
+  "price_gbp": 94.99,
   "product": "Wegovy pill",
   "treatment": "Wegovy pill"
  },
@@ -12995,7 +12995,7 @@
   "gphc_number": "9010146",
   "pharmacy": "Pharmacy2U",
   "pharmacy_website": "pharmacy2u.co.uk",
-  "price_gbp": 119.99,
+  "price_gbp": 114.99,
   "product": "Wegovy pill",
   "treatment": "Wegovy pill"
  },
@@ -17844,7 +17844,7 @@
   "gphc_number": "9010146",
   "pharmacy": "Pharmacy2U",
   "pharmacy_website": "pharmacy2u.co.uk",
-  "price_gbp": 99.99,
+  "price_gbp": 89.99,
   "product": "Wegovy injection",
   "treatment": "Wegovy injection"
  },
@@ -19924,7 +19924,7 @@
   "gphc_number": "9012029",
   "pharmacy": "Yourpharmacy",
   "pharmacy_website": "yourpharmacy.uk",
-  "price_gbp": 215.0,
+  "price_gbp": 220.0,
   "product": "Wegovy injection",
   "treatment": "Wegovy injection"
  },
@@ -20015,7 +20015,7 @@
   "gphc_number": "9012701",
   "pharmacy": "Zava",
   "pharmacy_website": "zavamed.com",
-  "price_gbp": 238.99,
+  "price_gbp": 208.99,
   "product": "Wegovy injection",
   "treatment": "Wegovy injection"
  },

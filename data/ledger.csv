@@ -2144,3 +2144,21 @@ detected_at_utc,date_uk,event,treatment,product,dose,pharmacy,gphc_number,old_pr
 2026-12-25T06:20:52Z,2026-12-25,price_change,Mounjaro,Mounjaro,2.5mg,Medicine Market place,1116946,89.00,84.00,-5.00,-5.6,NEW15
 2026-12-25T06:20:52Z,2026-12-25,price_change,Mounjaro,Mounjaro,5mg,Medicine Market place,1116946,144.00,139.00,-5.00,-3.5,NEW15
 2026-12-25T06:20:52Z,2026-12-25,price_change,Mounjaro,Mounjaro,7.5mg,Medicine Market place,1116946,168.00,163.00,-5.00,-3.0,NEW15
+2026-12-26T01:16:58Z,2026-12-26,price_change,Foundayo,Foundayo,14.5mg,Simple Online Pharmacy,9011287,189.00,184.00,-5.00,-2.6,
+2026-12-26T01:16:58Z,2026-12-26,price_change,Foundayo,Foundayo,17.2mg,Simple Online Pharmacy,9011287,199.00,194.00,-5.00,-2.5,
+2026-12-26T01:16:58Z,2026-12-26,price_change,Foundayo,Foundayo,2.5mg,Simple Online Pharmacy,9011287,119.00,114.00,-5.00,-4.2,
+2026-12-26T01:16:58Z,2026-12-26,price_change,Foundayo,Foundayo,5.5mg,Simple Online Pharmacy,9011287,139.00,134.00,-5.00,-3.6,
+2026-12-26T01:16:58Z,2026-12-26,price_change,Foundayo,Foundayo,9mg,Simple Online Pharmacy,9011287,169.00,164.00,-5.00,-3.0,
+2026-12-26T01:16:58Z,2026-12-26,price_change,Foundayo,Foundayo,0.8mg,Yourpharmacy,9012029,110.00,114.00,4.00,3.6,
+2026-12-26T01:16:58Z,2026-12-26,price_change,Foundayo,Foundayo,2.5mg,Zava,9012701,117.99,108.99,-9.00,-7.6,
+2026-12-26T01:16:58Z,2026-12-26,price_change,Orlistat,Orlistat,120mg,Boots Online Doctor,1030075,50.00,45.00,-5.00,-10.0,
+2026-12-26T01:16:58Z,2026-12-26,price_change,Orlistat,Xenical,120mg,Boots Online Doctor,1030075,58.00,52.20,-5.80,-10.0,
+2026-12-26T01:16:58Z,2026-12-26,price_change,Orlistat,Orlistat,120mg,Medicine Market place,1116946,33.90,36.99,3.09,9.1,
+2026-12-26T01:16:58Z,2026-12-26,price_change,Orlistat,Xenical,120mg,Medicine Market place,1116946,39.69,42.99,3.30,8.3,
+2026-12-26T01:16:58Z,2026-12-26,price_change,Wegovy pill,Wegovy pill,1.5mg,Lloyds Pharmacy,9011437,99.99,94.99,-5.00,-5.0,
+2026-12-26T01:16:58Z,2026-12-26,price_change,Wegovy pill,Wegovy pill,4mg,Lloyds Pharmacy,9011437,119.99,114.99,-5.00,-4.2,
+2026-12-26T01:16:58Z,2026-12-26,price_change,Wegovy pill,Wegovy pill,1.5mg,Pharmacy2U,9010146,99.99,94.99,-5.00,-5.0,
+2026-12-26T01:16:58Z,2026-12-26,price_change,Wegovy pill,Wegovy pill,4mg,Pharmacy2U,9010146,119.99,114.99,-5.00,-4.2,
+2026-12-26T01:16:58Z,2026-12-26,price_change,Wegovy injection,Wegovy injection,0.25mg,Pharmacy2U,9010146,99.99,89.99,-10.00,-10.0,
+2026-12-26T01:16:58Z,2026-12-26,price_change,Wegovy injection,Wegovy injection,2.4mg,Yourpharmacy,9012029,215.00,220.00,5.00,2.3,
+2026-12-26T01:16:58Z,2026-12-26,price_change,Wegovy injection,Wegovy injection,7.2mg,Zava,9012701,238.99,208.99,-30.00,-12.6,

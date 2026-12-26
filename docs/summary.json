@@ -1,11 +1,11 @@
 {
   "source": "MedEazy (medeazy.co.uk/data)",
   "licence": "CC BY 4.0",
-  "last_checked_date": "2026-12-25",
+  "last_checked_date": "2026-12-26",
   "tracking_since": "2026-10-04",
   "pharmacies_tracked": 79,
   "listings": 1546,
-  "price_changes_recorded": 575,
+  "price_changes_recorded": 593,
   "biggest_gap": {
     "treatment": "Wegovy injection",
     "product": "Wegovy injection",
@@ -40,7 +40,7 @@
       "dose": "2.5mg",
       "pharmacies": 52,
       "lowest": 64.0,
-      "median": 115.0,
+      "median": 111.49,
       "highest": 159.0,
       "gap": 95.0
     },
@@ -160,7 +160,7 @@
       "dose": "120mg",
       "pharmacies": 32,
       "lowest": 25.99,
-      "median": 36.99,
+      "median": 37.49,
       "highest": 89.0,
       "gap": 63.01
     },
@@ -240,7 +240,7 @@
       "dose": "1.5mg",
       "pharmacies": 68,
       "lowest": 59.0,
-      "median": 99.99,
+      "median": 99.5,
       "highest": 154.0,
       "gap": 95.0
     },
@@ -250,7 +250,7 @@
       "dose": "4mg",
       "pharmacies": 68,
       "lowest": 76.0,
-      "median": 117.99,
+      "median": 115.63,
       "highest": 185.0,
       "gap": 109.0
     },
