@@ -2162,3 +2162,25 @@ detected_at_utc,date_uk,event,treatment,product,dose,pharmacy,gphc_number,old_pr
 2026-12-26T01:16:58Z,2026-12-26,price_change,Wegovy injection,Wegovy injection,0.25mg,Pharmacy2U,9010146,99.99,89.99,-10.00,-10.0,
 2026-12-26T01:16:58Z,2026-12-26,price_change,Wegovy injection,Wegovy injection,2.4mg,Yourpharmacy,9012029,215.00,220.00,5.00,2.3,
 2026-12-26T01:16:58Z,2026-12-26,price_change,Wegovy injection,Wegovy injection,7.2mg,Zava,9012701,238.99,208.99,-30.00,-12.6,
+2026-12-26T07:25:54Z,2026-12-26,price_change,Foundayo,Foundayo,0.8mg,Curely,9012401,84.99,63.74,-21.25,-25.0,ME25
+2026-12-26T07:25:54Z,2026-12-26,price_change,Foundayo,Foundayo,14.5mg,Curely,9012401,139.99,104.99,-35.00,-25.0,ME25
+2026-12-26T07:25:54Z,2026-12-26,price_change,Foundayo,Foundayo,17.2mg,Curely,9012401,144.99,108.74,-36.25,-25.0,ME25
+2026-12-26T07:25:54Z,2026-12-26,price_change,Foundayo,Foundayo,2.5mg,Curely,9012401,84.99,63.74,-21.25,-25.0,ME25
+2026-12-26T07:25:54Z,2026-12-26,price_change,Foundayo,Foundayo,5.5mg,Curely,9012401,89.99,67.49,-22.50,-25.0,ME25
+2026-12-26T07:25:54Z,2026-12-26,price_change,Foundayo,Foundayo,9mg,Curely,9012401,110.99,83.24,-27.75,-25.0,ME25
+2026-12-26T07:25:54Z,2026-12-26,price_change,Mounjaro,Mounjaro,10mg,Curely,9012401,234.00,195.00,-39.00,-16.7,ME25
+2026-12-26T07:25:54Z,2026-12-26,price_change,Mounjaro,Mounjaro,12.5mg,Curely,9012401,260.10,216.75,-43.35,-16.7,ME25
+2026-12-26T07:25:54Z,2026-12-26,price_change,Mounjaro,Mounjaro,15mg,Curely,9012401,274.50,228.75,-45.75,-16.7,ME25
+2026-12-26T07:25:54Z,2026-12-26,price_change,Mounjaro,Mounjaro,2.5mg,Curely,9012401,108.90,90.75,-18.15,-16.7,ME25
+2026-12-26T07:25:54Z,2026-12-26,price_change,Mounjaro,Mounjaro,5mg,Curely,9012401,166.50,138.75,-27.75,-16.7,ME25
+2026-12-26T07:25:54Z,2026-12-26,price_change,Mounjaro,Mounjaro,7.5mg,Curely,9012401,214.20,178.50,-35.70,-16.7,ME25
+2026-12-26T07:25:54Z,2026-12-26,price_change,Wegovy pill,Wegovy pill,1.5mg,Curely,9012401,94.43,70.82,-23.61,-25.0,ME25
+2026-12-26T07:25:54Z,2026-12-26,price_change,Wegovy pill,Wegovy pill,25mg,Curely,9012401,177.78,133.34,-44.44,-25.0,ME25
+2026-12-26T07:25:54Z,2026-12-26,price_change,Wegovy pill,Wegovy pill,4mg,Curely,9012401,98.89,74.17,-24.72,-25.0,ME25
+2026-12-26T07:25:54Z,2026-12-26,price_change,Wegovy pill,Wegovy pill,9mg,Curely,9012401,116.67,87.50,-29.17,-25.0,ME25
+2026-12-26T07:25:54Z,2026-12-26,price_change,Wegovy injection,Wegovy injection,0.25mg,Curely,9012401,99.49,74.62,-24.87,-25.0,ME25
+2026-12-26T07:25:54Z,2026-12-26,price_change,Wegovy injection,Wegovy injection,0.5mg,Curely,9012401,109.99,82.49,-27.50,-25.0,ME25
+2026-12-26T07:25:54Z,2026-12-26,price_change,Wegovy injection,Wegovy injection,1.7mg,Curely,9012401,169.99,127.49,-42.50,-25.0,ME25
+2026-12-26T07:25:54Z,2026-12-26,price_change,Wegovy injection,Wegovy injection,1mg,Curely,9012401,119.99,89.99,-30.00,-25.0,ME25
+2026-12-26T07:25:54Z,2026-12-26,price_change,Wegovy injection,Wegovy injection,2.4mg,Curely,9012401,219.89,164.92,-54.97,-25.0,ME25
+2026-12-26T07:25:54Z,2026-12-26,price_change,Wegovy injection,Wegovy injection,7.2mg,Curely,9012401,239.89,179.92,-59.97,-25.0,ME25

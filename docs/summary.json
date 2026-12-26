@@ -5,7 +5,7 @@
   "tracking_since": "2026-10-04",
   "pharmacies_tracked": 79,
   "listings": 1546,
-  "price_changes_recorded": 593,
+  "price_changes_recorded": 615,
   "biggest_gap": {
     "treatment": "Wegovy injection",
     "product": "Wegovy injection",
@@ -39,10 +39,10 @@
       "product": "Foundayo",
       "dose": "2.5mg",
       "pharmacies": 52,
-      "lowest": 64.0,
+      "lowest": 63.74,
       "median": 111.49,
       "highest": 159.0,
-      "gap": 95.0
+      "gap": 95.26
     },
     {
       "treatment": "Foundayo",
@@ -69,20 +69,20 @@
       "product": "Foundayo",
       "dose": "14.5mg",
       "pharmacies": 52,
-      "lowest": 111.0,
+      "lowest": 104.99,
       "median": 168.49,
       "highest": 229.0,
-      "gap": 118.0
+      "gap": 124.01
     },
     {
       "treatment": "Foundayo",
       "product": "Foundayo",
       "dose": "17.2mg",
       "pharmacies": 52,
-      "lowest": 111.0,
+      "lowest": 108.74,
       "median": 179.0,
       "highest": 229.0,
-      "gap": 118.0
+      "gap": 120.26
     },
     {
       "treatment": "Mounjaro",
@@ -210,7 +210,7 @@
       "dose": "1.7mg",
       "pharmacies": 76,
       "lowest": 83.0,
-      "median": 169.5,
+      "median": 169.0,
       "highest": 249.95,
       "gap": 166.95
     },
@@ -249,30 +249,30 @@
       "product": "Wegovy pill",
       "dose": "4mg",
       "pharmacies": 68,
-      "lowest": 76.0,
+      "lowest": 74.17,
       "median": 115.63,
       "highest": 185.0,
-      "gap": 109.0
+      "gap": 110.83
     },
     {
       "treatment": "Wegovy pill",
       "product": "Wegovy pill",
       "dose": "9mg",
       "pharmacies": 67,
-      "lowest": 91.0,
+      "lowest": 87.5,
       "median": 139.0,
       "highest": 219.0,
-      "gap": 128.0
+      "gap": 131.5
     },
     {
       "treatment": "Wegovy pill",
       "product": "Wegovy pill",
       "dose": "25mg",
       "pharmacies": 65,
-      "lowest": 136.0,
+      "lowest": 133.34,
       "median": 189.0,
       "highest": 269.0,
-      "gap": 133.0
+      "gap": 135.66
     }
   ]
 }
